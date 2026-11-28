@@ -13,11 +13,19 @@ Website and PDF catalogs for **Acron Hardware Company** (https://acronhardwareco
 data/products/<sku-slug>.json   one file per SKU (213 at last build), validated by src/lib/schema.ts
 data/taxonomy.json              categories → sub_categories (ids + labels)
 data/finishes.json              finish ids → label + swatch hex
-public/products/<sku-slug>/     main.webp, drawing.webp / drawing.svg
+public/products/<sku-slug>/     main.webp (photo) · drawing.webp · section.svg + render.webp (railing 3D render)
 public/brand/                   acron-logo.svg, -light, -compact, acron-mark.svg (vectorised logo)
 src/lib/site.ts                 company info, WhatsApp, address, global showPrices switch
 ```
-Pages and catalogs **only** read data through `src/lib/products.ts` (`getProducts`, `getProduct`, `getTaxonomy`, `getFinishes`). Never hard-code product facts in components.
+Pages and catalogs **only** read data through `src/lib/products.ts` (`getProducts`, `getProduct`, `getTaxonomy`, `getFinishes`)
+and `src/lib/catalog.ts` (labels, client summaries, TDS/catalog file paths). Never hard-code product facts in components.
+
+## Site map (src/app)
+`/` home · `/products` (client `ProductBrowser`: facets + Fuse search, URL-synced `?category=&sub=cat/sub&finish=&glass=&material=&q=`) ·
+`/products/[slug]` (gallery, specs, `InquiryPanel` → WhatsApp, TDS link if `public/tds/<slug>.pdf` exists, Product JSON-LD) ·
+`/catalogs` (links `public/catalogs/*.pdf` when present) · `/partners` (form → WhatsApp/mailto, no backend) · `/about` · `/contact` ·
+`sitemap.ts`, `robots.ts`, `opengraph-image.tsx`. Organization JSON-LD in `layout.tsx`.
+Next 16 Cache Components is on: no `new Date()`/`Math.random()` in server components; `params` is a Promise.
 
 ## Commands
 | Command | What it does |
@@ -26,6 +34,7 @@ Pages and catalogs **only** read data through `src/lib/products.ts` (`getProduct
 | `npm run build` | Runs `validate:data` first (prebuild), then `next build` |
 | `npm run validate:data` | Zod-validates every product JSON, plus duplicate, taxonomy and image-exists checks |
 | `npm run data:build` | Regenerates products from the raw PDFs (needs `reference_assets/`; see below) |
+| `npm run images:render` | three.js + headless Chromium: extrudes each railing `section.svg` into `render.webp` (re-run `data:build` afterwards) |
 | `npm run build:catalogs` | Typst → `public/catalogs/*.pdf` (Phase 4) |
 | `npm run lint` | ESLint |
 
@@ -68,7 +77,8 @@ Prices are stored but hidden: a price renders only if `site.showPrices && produc
 - Company contact details come from `src/lib/site.ts`, never inline strings.
 - Domain is always `https://acronhardwarecompany.com` (canonical, OG, JSON-LD, sitemap).
 - Keep `data_status` honest: use `needs-review` for inferred codes, `partial` when specs are missing.
-- Image provenance goes in `image_source`. Only use images Acron owns or has a licence for (see MISSING_DATA_REPORT.md §C).
+- Image provenance goes in `image_source` (`catalog-crop`, `3d-render`, `supplier`, `own-photo`, ...). Only use images Acron owns or
+  has a licence for, never competitor/brand photos (see MISSING_DATA_REPORT.md §E). Bad crops: tune `crop_frac` in overrides.json.
 
 ## Open items
 See `MISSING_DATA_REPORT.md`: domain email, slim SKU dimensions, photography, SS 316 confirmation.

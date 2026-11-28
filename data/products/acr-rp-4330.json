@@ -12,10 +12,11 @@
   "load_capacity_kg": null,
   "dimensions_mm": "13.00, 40.10, 1.00, 1.70, 35.10",
   "images": [
+    "/products/acr-rp-4330/render.webp",
     "/products/acr-rp-4330/drawing.webp"
   ],
-  "technical_drawing": "/products/acr-rp-4330/drawing.svg",
-  "image_source": "catalog-crop",
+  "technical_drawing": "/products/acr-rp-4330/drawing.webp",
+  "image_source": "3d-render",
   "features": [],
   "specs": {
     "Section No.": "4330",
@@ -30,6 +31,7 @@
     "max": 2.4
   },
   "die_section_no": "4330",
+  "section_outline": "/products/acr-rp-4330/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,

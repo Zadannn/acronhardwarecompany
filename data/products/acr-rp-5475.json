@@ -12,10 +12,11 @@
   "load_capacity_kg": null,
   "dimensions_mm": "41.00, Ø3.20, 12.00, 75.00, 1.60, 65.00",
   "images": [
+    "/products/acr-rp-5475/render.webp",
     "/products/acr-rp-5475/drawing.webp"
   ],
-  "technical_drawing": "/products/acr-rp-5475/drawing.svg",
-  "image_source": "catalog-crop",
+  "technical_drawing": "/products/acr-rp-5475/drawing.webp",
+  "image_source": "3d-render",
   "features": [],
   "specs": {
     "Section No.": "5475",
@@ -30,6 +31,7 @@
     "max": 7.16
   },
   "die_section_no": "5475",
+  "section_outline": "/products/acr-rp-5475/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,

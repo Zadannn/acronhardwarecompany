@@ -12,10 +12,11 @@
   "load_capacity_kg": null,
   "dimensions_mm": "25.00, 1.60, 46.10, 46.10",
   "images": [
+    "/products/acr-rp-4604/render.webp",
     "/products/acr-rp-4604/drawing.webp"
   ],
-  "technical_drawing": "/products/acr-rp-4604/drawing.svg",
-  "image_source": "catalog-crop",
+  "technical_drawing": "/products/acr-rp-4604/drawing.webp",
+  "image_source": "3d-render",
   "features": [],
   "specs": {
     "Section No.": "4604",
@@ -30,6 +31,7 @@
     "max": 4.6
   },
   "die_section_no": "4604",
+  "section_outline": "/products/acr-rp-4604/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,

@@ -8,7 +8,7 @@ Generated from `extracted/` (by `scripts/extract_catalogs.py` and `scripts/audit
 |---|---|---|---|---|
 | AHC present catalogues | Acron Catalog 2022 (2).pdf | 21 | Mixed: specs are baked into images, so OCR was required | **Acron, glass hardware** (price list) |
 | AHC present catalogues | ACRON_SLIM_PROFILE_CATALOGUE_REVISED_2026.pdf | 24 | None (full-page scans), OCR only | **Acron, slim profiles** |
-| AHC present catalogues | RAILING-ACRON.pdf | 7 | Vector with clean native text | **Acron, railing profiles** (die drawings) |
+| AHC present catalogues | RAILING-ACRON.pdf | 7 | Raster drawings plus vector text | **Acron, railing profiles** (die drawings) |
 | Other brand catalogue | Catalogue 2024.pdf (Perfex, "A Class for Glass") | 60 | None | Competitor reference |
 | Other brand catalogue | 8.1-HONNEX PRICE LIST.pdf | 28 | None | Competitor reference |
 | Other brand catalogue | HONNEX -SLIM-PRICE LIST.pdf | 20 | None | Competitor reference |
@@ -52,7 +52,7 @@ Finishes: Black Matt, Bright Gold, Gold Brush, Rose Gold Brush, Champagne Brush.
 | `base-shoes` (bottom channels) | 4–7 | 41 | Same as above |
 | `railing-accessories` *(proposed)* | 2022 p.18 | 9 | SG 101–109 spigots (round/square), handrail connectors, studs |
 
-The drawings are **vector**, so the cross-sections can be cropped cleanly as SVG or PNG for `technical_drawing`.
+The drawings are a **raster scan (about 190 dpi) with vector dimension text**. The green die sections are traced with potrace (`section.svg`) and extruded into 3D renders (`render.webp`).
 
 ## 3. Proposed SKU code scheme (only for products with no printed code)
 - Glass hardware: keep the printed `AR`/`ARDL`/`ARSR` codes, normalised to `AR-001A` and `ARDL-19`.
@@ -67,3 +67,13 @@ The drawings are **vector**, so the cross-sections can be cropped cleanly as SVG
 - **Perfex 2024:** a gold, grey and white luxury palette. Profile pages pair numbered elevation drawings with section drawings and a finish-swatch strip at the top right. This pattern is worth adopting.
 - **Honnex:** product photo, elevation drawing and an exploded "Profiles & Accessories" grid with codes. Pages are dense but very scannable.
 - **Acron today:** red and black, photo-led, with "Material List / Finishes / Features" blocks. This block structure is strong and maps directly onto the schema.
+
+## Drive file IDs (for re-downloading into reference_assets/)
+| File | ID |
+|---|---|
+| AHC present catalogues/Acron Catalog 2022 (2).pdf | 1TCgskOzyN-zcgM-e9wx51-4FXhwSYbG7 |
+| AHC present catalogues/RAILING-ACRON.pdf | 1NT8mVoFrdxFSCTqIigdUvpypH9n7zTMf |
+| AHC present catalogues/ACRON_SLIM_PROFILE_CATALOGUE_REVISED_2026.pdf | 16hQ1bOThP0SBRpIgVRX0icoaHpcTYdXs |
+| Other brand catalogue (for reference)/Catalogue 2024.pdf | 1skCQSsDvgNZ7Hj0Ai8uHm0RZUD7SFlI5 |
+| Other brand catalogue (for reference)/HONNEX -SLIM-PRICE LIST.pdf | 1mKjFdyW62X5pNqw-Ua7wj04hwrB-qgU3 |
+| Other brand catalogue (for reference)/8.1-HONNEX PRICE LIST.pdf | 1kYPCYfgaZS7-s5z64vIvKBW5Cm4X9NV6 |

@@ -12,10 +12,11 @@
   "load_capacity_kg": null,
   "dimensions_mm": "50.00, 50.00, 17.90",
   "images": [
+    "/products/acr-rp-5205/render.webp",
     "/products/acr-rp-5205/drawing.webp"
   ],
-  "technical_drawing": "/products/acr-rp-5205/drawing.svg",
-  "image_source": "catalog-crop",
+  "technical_drawing": "/products/acr-rp-5205/drawing.webp",
+  "image_source": "3d-render",
   "features": [],
   "specs": {
     "Section No.": "5205",
@@ -30,6 +31,7 @@
     "max": 3.9
   },
   "die_section_no": "5205",
+  "section_outline": "/products/acr-rp-5205/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,

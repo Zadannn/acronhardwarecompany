@@ -12,10 +12,11 @@
   "load_capacity_kg": null,
   "dimensions_mm": "Ø49.74, 1.38, 47.41, 1.30, 20.40",
   "images": [
+    "/products/acr-rp-4349/render.webp",
     "/products/acr-rp-4349/drawing.webp"
   ],
-  "technical_drawing": "/products/acr-rp-4349/drawing.svg",
-  "image_source": "catalog-crop",
+  "technical_drawing": "/products/acr-rp-4349/drawing.webp",
+  "image_source": "3d-render",
   "features": [],
   "specs": {
     "Section No.": "4349",
@@ -30,6 +31,7 @@
     "max": 3.0
   },
   "die_section_no": "4349",
+  "section_outline": "/products/acr-rp-4349/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,

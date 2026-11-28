@@ -12,10 +12,11 @@
   "load_capacity_kg": null,
   "dimensions_mm": "10.00, 30.10, 1.5, 19.50",
   "images": [
+    "/products/acr-rp-2884/render.webp",
     "/products/acr-rp-2884/drawing.webp"
   ],
-  "technical_drawing": "/products/acr-rp-2884/drawing.svg",
-  "image_source": "catalog-crop",
+  "technical_drawing": "/products/acr-rp-2884/drawing.webp",
+  "image_source": "3d-render",
   "features": [],
   "specs": {
     "Section No.": "2884",
@@ -30,6 +31,7 @@
     "max": 1.35
   },
   "die_section_no": "2884",
+  "section_outline": "/products/acr-rp-2884/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,

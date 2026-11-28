@@ -249,5 +249,56 @@
       ],
       "data_status": "partial"
     }
-  ]
+  ],
+  "crop_frac": {
+    "_doc": "[x0,y0,x1,y1] fractions of the catalog row crop, for rows whose photo shares space with accessories/tables",
+    "AR-75-CP": [
+      0,
+      0,
+      1,
+      0.6
+    ],
+    "AR-8000-CP": [
+      0,
+      0,
+      1,
+      0.6
+    ],
+    "AR-9000-CP": [
+      0,
+      0,
+      1,
+      0.6
+    ],
+    "ARHP-1000-CP": [
+      0,
+      0,
+      1,
+      0.6
+    ],
+    "AR-150": [
+      0,
+      0,
+      1,
+      0.3
+    ],
+    "AR-022": [
+      0,
+      0,
+      0.62,
+      0.36
+    ],
+    "AR-024": [
+      0,
+      0,
+      0.62,
+      0.36
+    ],
+    "ARSR-002": [
+      0,
+      0,
+      0.62,
+      0.4
+    ]
+  }
 }

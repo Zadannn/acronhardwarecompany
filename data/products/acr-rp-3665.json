@@ -12,10 +12,11 @@
   "load_capacity_kg": null,
   "dimensions_mm": "8.50, 33.0, 21.80",
   "images": [
+    "/products/acr-rp-3665/render.webp",
     "/products/acr-rp-3665/drawing.webp"
   ],
-  "technical_drawing": "/products/acr-rp-3665/drawing.svg",
-  "image_source": "catalog-crop",
+  "technical_drawing": "/products/acr-rp-3665/drawing.webp",
+  "image_source": "3d-render",
   "features": [],
   "specs": {
     "Section No.": "3665",
@@ -30,6 +31,7 @@
     "max": 3.35
   },
   "die_section_no": "3665",
+  "section_outline": "/products/acr-rp-3665/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,

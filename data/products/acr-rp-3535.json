@@ -12,10 +12,11 @@
   "load_capacity_kg": null,
   "dimensions_mm": "17.5, 2.4, 60.0, 40.0",
   "images": [
+    "/products/acr-rp-3535/render.webp",
     "/products/acr-rp-3535/drawing.webp"
   ],
-  "technical_drawing": "/products/acr-rp-3535/drawing.svg",
-  "image_source": "catalog-crop",
+  "technical_drawing": "/products/acr-rp-3535/drawing.webp",
+  "image_source": "3d-render",
   "features": [],
   "specs": {
     "Section No.": "3535",
@@ -30,6 +31,7 @@
     "max": 6.3
   },
   "die_section_no": "3535",
+  "section_outline": "/products/acr-rp-3535/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,

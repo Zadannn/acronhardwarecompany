@@ -12,10 +12,11 @@
   "load_capacity_kg": null,
   "dimensions_mm": "44.90, 30.39, 120.11, 45.30",
   "images": [
+    "/products/acr-rp-4338/render.webp",
     "/products/acr-rp-4338/drawing.webp"
   ],
-  "technical_drawing": "/products/acr-rp-4338/drawing.svg",
-  "image_source": "catalog-crop",
+  "technical_drawing": "/products/acr-rp-4338/drawing.webp",
+  "image_source": "3d-render",
   "features": [],
   "specs": {
     "Section No.": "4338",
@@ -30,6 +31,7 @@
     "max": 19.8
   },
   "die_section_no": "4338",
+  "section_outline": "/products/acr-rp-4338/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,

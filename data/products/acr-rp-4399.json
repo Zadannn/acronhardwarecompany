@@ -12,10 +12,11 @@
   "load_capacity_kg": null,
   "dimensions_mm": "64.10, 74.11, Ø6.00, 21.50",
   "images": [
+    "/products/acr-rp-4399/render.webp",
     "/products/acr-rp-4399/drawing.webp"
   ],
-  "technical_drawing": "/products/acr-rp-4399/drawing.svg",
-  "image_source": "catalog-crop",
+  "technical_drawing": "/products/acr-rp-4399/drawing.webp",
+  "image_source": "3d-render",
   "features": [],
   "specs": {
     "Section No.": "4399",
@@ -30,6 +31,7 @@
     "max": 16.15
   },
   "die_section_no": "4399",
+  "section_outline": "/products/acr-rp-4399/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,

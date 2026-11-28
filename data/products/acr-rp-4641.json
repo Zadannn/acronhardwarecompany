@@ -12,10 +12,11 @@
   "load_capacity_kg": null,
   "dimensions_mm": "75.09, 65.34, 5.00, Ø5.00, 21.76",
   "images": [
+    "/products/acr-rp-4641/render.webp",
     "/products/acr-rp-4641/drawing.webp"
   ],
-  "technical_drawing": "/products/acr-rp-4641/drawing.svg",
-  "image_source": "catalog-crop",
+  "technical_drawing": "/products/acr-rp-4641/drawing.webp",
+  "image_source": "3d-render",
   "features": [],
   "specs": {
     "Section No.": "4641",
@@ -30,6 +31,7 @@
     "max": 15.5
   },
   "die_section_no": "4641",
+  "section_outline": "/products/acr-rp-4641/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,

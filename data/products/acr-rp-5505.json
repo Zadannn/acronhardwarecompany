@@ -12,10 +12,11 @@
   "load_capacity_kg": null,
   "dimensions_mm": "27.03, 2.02, 115.34, 27.05, 55.11",
   "images": [
+    "/products/acr-rp-5505/render.webp",
     "/products/acr-rp-5505/drawing.webp"
   ],
-  "technical_drawing": "/products/acr-rp-5505/drawing.svg",
-  "image_source": "catalog-crop",
+  "technical_drawing": "/products/acr-rp-5505/drawing.webp",
+  "image_source": "3d-render",
   "features": [],
   "specs": {
     "Section No.": "5505",
@@ -30,6 +31,7 @@
     "max": 15.715
   },
   "die_section_no": "5505",
+  "section_outline": "/products/acr-rp-5505/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,

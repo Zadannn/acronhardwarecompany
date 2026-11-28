@@ -12,10 +12,11 @@
   "load_capacity_kg": null,
   "dimensions_mm": "70.20, 30.20, Ø3.50, 1.60, 20.20",
   "images": [
+    "/products/acr-rp-4690/render.webp",
     "/products/acr-rp-4690/drawing.webp"
   ],
-  "technical_drawing": "/products/acr-rp-4690/drawing.svg",
-  "image_source": "catalog-crop",
+  "technical_drawing": "/products/acr-rp-4690/drawing.webp",
+  "image_source": "3d-render",
   "features": [],
   "specs": {
     "Section No.": "4690",
@@ -30,6 +31,7 @@
     "max": 4.0
   },
   "die_section_no": "4690",
+  "section_outline": "/products/acr-rp-4690/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,

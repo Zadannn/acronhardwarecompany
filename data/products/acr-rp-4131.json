@@ -12,10 +12,11 @@
   "load_capacity_kg": null,
   "dimensions_mm": "2.20, 36.00, 2.20, 94.29, 125.00",
   "images": [
+    "/products/acr-rp-4131/render.webp",
     "/products/acr-rp-4131/drawing.webp"
   ],
-  "technical_drawing": "/products/acr-rp-4131/drawing.svg",
-  "image_source": "catalog-crop",
+  "technical_drawing": "/products/acr-rp-4131/drawing.webp",
+  "image_source": "3d-render",
   "features": [],
   "specs": {
     "Section No.": "4131",
@@ -30,6 +31,7 @@
     "max": 5.35
   },
   "die_section_no": "4131",
+  "section_outline": "/products/acr-rp-4131/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,

@@ -12,10 +12,11 @@
   "load_capacity_kg": null,
   "dimensions_mm": "5.10, 65.80, R1.80, 19.40, 71.00",
   "images": [
+    "/products/acr-rp-5349/render.webp",
     "/products/acr-rp-5349/drawing.webp"
   ],
-  "technical_drawing": "/products/acr-rp-5349/drawing.svg",
-  "image_source": "catalog-crop",
+  "technical_drawing": "/products/acr-rp-5349/drawing.webp",
+  "image_source": "3d-render",
   "features": [],
   "specs": {
     "Section No.": "5349",
@@ -30,6 +31,7 @@
     "max": 9.041
   },
   "die_section_no": "5349",
+  "section_outline": "/products/acr-rp-5349/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,

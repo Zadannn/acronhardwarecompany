@@ -12,10 +12,11 @@
   "load_capacity_kg": null,
   "dimensions_mm": "22.67, Ø3.40, 2.20, 80.20, 2.20, 19.60",
   "images": [
+    "/products/acr-rp-5292/render.webp",
     "/products/acr-rp-5292/drawing.webp"
   ],
-  "technical_drawing": "/products/acr-rp-5292/drawing.svg",
-  "image_source": "catalog-crop",
+  "technical_drawing": "/products/acr-rp-5292/drawing.webp",
+  "image_source": "3d-render",
   "features": [],
   "specs": {
     "Section No.": "5292",
@@ -30,6 +31,7 @@
     "max": 9.42
   },
   "die_section_no": "5292",
+  "section_outline": "/products/acr-rp-5292/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,

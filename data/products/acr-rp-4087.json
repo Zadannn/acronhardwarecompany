@@ -12,10 +12,11 @@
   "load_capacity_kg": null,
   "dimensions_mm": "25.00, 30.10, 5.40",
   "images": [
+    "/products/acr-rp-4087/render.webp",
     "/products/acr-rp-4087/drawing.webp"
   ],
-  "technical_drawing": "/products/acr-rp-4087/drawing.svg",
-  "image_source": "catalog-crop",
+  "technical_drawing": "/products/acr-rp-4087/drawing.webp",
+  "image_source": "3d-render",
   "features": [],
   "specs": {
     "Section No.": "4087",
@@ -30,6 +31,7 @@
     "max": 3.65
   },
   "die_section_no": "4087",
+  "section_outline": "/products/acr-rp-4087/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,

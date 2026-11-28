@@ -26,9 +26,9 @@ Priority: 🔴 blocks launch quality · 🟠 degrades UX or catalog · 🟢 nice
 ## C. Images
 | # | Source | Status |
 |---|---|---|
-| 🔴 14 | 2022 glass hardware catalog | 37 unique embedded images, and **36 of 37 are under 500 px**. They are stored as JPEG-2000 (`.jpx`), which browsers can't display, so they must be converted to WebP. Many SKUs have no image of their own (photos are shared or composited). **Studio photos needed, white background, at least 1500 px** |
+| 🟠 14 | 2022 glass hardware catalog (crops cleaned and centred; still low-res) | 37 unique embedded images, and **36 of 37 are under 500 px**. They are stored as JPEG-2000 (`.jpx`), which browsers can't display, so they must be converted to WebP. Many SKUs have no image of their own (photos are shared or composited). **Studio photos needed, white background, at least 1500 px** |
 | 🟠 15 | Slim catalog | Each page is one full-page scan of 1000 px or more. Product shots must be cropped from the scans and will carry the catalog background. `rembg` cleanup helps, but proper renders or photos are better |
-| 🟢 16 | Railing | Vector drawings, so cross-sections can be cropped as clean, sharp line drawings. No product photos exist; lifestyle or installation shots are needed for the website hero |
+| ✅ 16 | Railing | All 66 profiles now have 3D renders made from Acron's own die sections (`image_source: 3d-render`). Installation photos are still wanted |
 | 🟠 17 | Application and lifestyle photos | Only the slim catalog has usable interior shots, about 6. The homepage "Applications Showcase" needs 6–10 more |
 | ✅ 18 | Logo | Vectorised to `public/brand/*.svg`: a geometric emblem plus a traced wordmark. A designer redraw of the wordmark is still recommended for print |
 

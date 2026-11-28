@@ -431,11 +431,19 @@ def crop_2022(doc, p, slug_dir):
     c = p.pop("_crop")
     pi, top, bot, x1 = c[:4]
     page = doc[pi]
-    img = render_clip(page, pymupdf.Rect(40, top + 3, x1 - 6, bot - 3), dpi=250)
-    img = trim_white(strip_red(img))
+    rect = pymupdf.Rect(40, top + 3, x1 - 6, bot - 3)
+    fr = OVR.get("crop_frac", {}).get(p["sku_code"])  # [x0,y0,x1,y1] fractions of the row crop
+    if fr:
+        rect = pymupdf.Rect(rect.x0 + rect.width * fr[0], rect.y0 + rect.height * fr[1],
+                            rect.x0 + rect.width * fr[2], rect.y0 + rect.height * fr[3])
+    img = render_clip(page, rect, dpi=250)
+    img = square_on_white(trim_white(strip_red(img)))
     out = slug_dir / "main.webp"
     save_webp(img, out)
     return [web_path(out)]
+
+
+import numpy as np
 
 
 def strip_red(img):
@@ -443,17 +451,44 @@ def strip_red(img):
     import numpy as np
     arr = np.asarray(img.convert("RGB")).astype(int)
     r, g, b = arr[..., 0], arr[..., 1], arr[..., 2]
-    red = ((r > 140) & (r - g > 60) & (r - b > 60)) | ((r > 170) & (r - g > 18) & (r - b > 18))
+    red = ((r > 140) & (r - g > 60) & (r - b > 60)) | ((r > 170) & (r - g > 18) & (r - b > 18)) | ((r > 185) & (r - (g + b) / 2 > 6))
     # grow mask by 2px to catch anti-aliased edges
     m = red.copy()
     for dy, dx in ((1, 0), (-1, 0), (0, 1), (0, -1), (2, 0), (-2, 0), (0, 2), (0, -2)):
         m |= np.roll(np.roll(red, dy, 0), dx, 1)
     arr[m] = 255
+    arr[arr.min(axis=2) > 222] = 255  # flatten paper texture / logo ghost speckle to pure white
     # erase table rules: rows/cols that are >60% dark across the crop
     dark = arr.mean(axis=2) < 140
-    arr[dark.mean(axis=1) > 0.6, :] = 255
-    arr[:, dark.mean(axis=0) > 0.6] = 255
-    return Image.fromarray(arr.astype("uint8"))
+    arr[dark.mean(axis=1) > 0.85, :] = 255
+    arr[:, dark.mean(axis=0) > 0.85] = 255
+    return Image.fromarray(keep_main_object(arr).astype("uint8"))
+
+
+def keep_main_object(arr):
+    """Drop specks: keep connected regions >= 6% of the largest one (product + its parts)."""
+    from scipy import ndimage
+    ink = arr.min(axis=2) < 235
+    lab, n = ndimage.label(ndimage.binary_dilation(ink, iterations=6))
+    if n <= 1:
+        return arr
+    sizes = ndimage.sum(ink, lab, range(1, n + 1))
+    keep = {i + 1 for i, s in enumerate(sizes) if s >= sizes.max() * 0.06}
+    arr[~np.isin(lab, list(keep))] = 255
+    return arr
+
+
+def square_on_white(img, size=900, fill=0.8):
+    """Centre on a square white canvas (product occupies `fill` of the frame), upscale small crops."""
+    from PIL import ImageFilter
+    w, h = img.size
+    k = size * fill / max(w, h)
+    img = img.resize((max(1, int(w * k)), max(1, int(h * k))), Image.LANCZOS)
+    if k > 1.2:
+        img = img.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+    canvas = Image.new("RGB", (size, size), "white")
+    canvas.paste(img, ((size - img.width) // 2, (size - img.height) // 2))
+    return canvas
 
 
 def trim_white(img, pad=12):
@@ -524,64 +559,27 @@ def parse_railing():
 
 
 def railing_drawing(doc, p, slug_dir):
-    """Vector-crop the die drawing to SVG (sharp at any size) + a PNG for Typst/OG use."""
+    """The railing PDF is a raster scan with vector dimension text. Export:
+    drawing.webp (dimensioned drawing) and section.svg (potrace of the green die section, for 3D renders)."""
+    import subprocess, tempfile
+    import numpy as np
     pno, cell = p.pop("_cell")
-    out_svg, out_png = slug_dir / "drawing.svg", slug_dir / "drawing.webp"
+    out_png, out_sec = slug_dir / "drawing.webp", slug_dir / "section.svg"
     if DRY:
-        return web_path(out_svg), web_path(out_png)
+        return web_path(out_png), web_path(out_sec)
     slug_dir.mkdir(parents=True, exist_ok=True)
-    out_svg.write_text(region_svg(doc[pno], cell))
-    save_webp(trim_white(render_clip(doc[pno], cell, dpi=300)), out_png)
-    return web_path(out_svg), web_path(out_png)
-
-
-def _hex(c):
-    return "none" if c is None else "#%02x%02x%02x" % tuple(int(v * 255) for v in c[:3])
-
-
-def region_svg(page, cell):
-    """Compact SVG of only the vector paths + text inside `cell` (page coords -> local)."""
-    ox, oy = cell.x0, cell.y0
-    f = lambda pt: f"{pt.x - ox:.2f},{pt.y - oy:.2f}"
-    parts = []
-    for d in page.get_drawings():
-        rc = d["rect"]
-        if not cell.contains(pymupdf.Point((rc.x0 + rc.x1) / 2, (rc.y0 + rc.y1) / 2)):
-            continue
-        cmd = []
-        for it in d["items"]:
-            if it[0] == "l":
-                cmd.append(f"M{f(it[1])}L{f(it[2])}")
-            elif it[0] == "c":
-                cmd.append(f"M{f(it[1])}C{f(it[2])} {f(it[3])} {f(it[4])}")
-            elif it[0] == "re":
-                q = it[1]
-                cmd.append(f"M{q.x0 - ox:.2f},{q.y0 - oy:.2f}h{q.width:.2f}v{q.height:.2f}h{-q.width:.2f}z")
-            elif it[0] == "qu":
-                q = it[1]
-                cmd.append(f"M{f(q.ul)}L{f(q.ur)}L{f(q.lr)}L{f(q.ll)}z")
-        if not cmd:
-            continue
-        fill, stroke = _hex(d.get("fill")), _hex(d.get("color"))
-        attrs = f'fill="{fill}" stroke="{stroke}"'
-        if stroke != "none":
-            attrs += f' stroke-width="{d.get("width") or 0.5:.2f}"'
-        if d.get("even_odd"):
-            attrs += ' fill-rule="evenodd"'
-        parts.append(f'<path d="{"".join(cmd)}" {attrs}/>')
-    for b in page.get_text("dict", clip=cell)["blocks"]:
-        for l in b.get("lines", []):
-            for sp in l["spans"]:
-                t = sp["text"].strip()
-                if not t or not cell.contains(pymupdf.Rect(sp["bbox"])):
-                    continue
-                x, y = sp["origin"]
-                t = t.replace("&", "&amp;").replace("<", "&lt;")
-                col = sp["color"]
-                parts.append(f'<text x="{x - ox:.2f}" y="{y - oy:.2f}" font-size="{sp["size"]:.1f}" '
-                             f'font-family="Inter, Arial, sans-serif" fill="#{col:06x}">{t}</text>')
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {cell.width:.1f} {cell.height:.1f}" '
-            f'width="{cell.width:.0f}" height="{cell.height:.0f}">' + "".join(parts) + "</svg>\n")
+    img = render_clip(doc[pno], cell, dpi=400).convert("RGB")
+    save_webp(trim_white(img), out_png)
+    a = np.asarray(img).astype(int)
+    mask = (a[..., 1] - a[..., 0] > 40) & (a[..., 1] - a[..., 2] > 20)
+    if mask.sum() < 200:
+        return web_path(out_png), None
+    m = Image.fromarray(np.where(mask, 0, 255).astype("uint8")).convert("1")
+    with tempfile.TemporaryDirectory() as t:
+        m.save(f"{t}/m.pbm")
+        subprocess.run(["potrace", f"{t}/m.pbm", "-s", "-o", str(out_sec), "-t", "20", "-a", "1.0", "-O", "0.4",
+                        "--flat", "--tight", "--fillcolor", "#2a7a4b"], check=True)
+    return web_path(out_png), web_path(out_sec)
 
 
 # ============================================================================= slim profiles (scanned)
@@ -683,7 +681,7 @@ def slim_images(doc, p, slug_dir):
     pi, mat_left = p.pop("_slim")
     page = doc[pi]
     r = page.rect
-    photo = render_clip(page, pymupdf.Rect(0, r.height * 0.095, r.width, r.height * 0.445), dpi=200)
+    photo = render_clip(page, pymupdf.Rect(0, r.height * 0.145, r.width, r.height * 0.37), dpi=200)
     dx0, dx1 = (r.width * 0.42, r.width * 0.99) if mat_left else (r.width * 0.01, r.width * 0.62)
     draw = trim_white(render_clip(page, pymupdf.Rect(dx0, r.height * 0.50, dx1, r.height * 0.775), dpi=200))
     save_webp(photo, slug_dir / "main.webp")
@@ -711,7 +709,7 @@ def finalize(p):
         p["slug"] = slugify(f"{p['sku_code']} {p['name']}")[:80].strip("-")
     order = ["sku_code", "slug", "name", "category", "sub_category", "finishes", "material_grade",
              "glass_thickness_mm", "load_capacity_kg", "dimensions_mm", "images", "technical_drawing",
-             "image_source", "features", "specs", "variants", "system_components", "weight_kg_per_12ft", "die_section_no",
+             "image_source", "features", "specs", "variants", "system_components", "weight_kg_per_12ft", "die_section_no", "section_outline",
              "price_inr", "price_unit", "show_price", "source_ref", "data_status"]
     return {k: p[k] for k in order if k in p}
 
@@ -725,8 +723,14 @@ def main():
         p["images"] = crop_2022(d22, p, OUT_IMG / slugify(sku))
         allp.append(p)
     for sku, p in rail.items():
-        svg, png = railing_drawing(drail, p, OUT_IMG / slugify(sku))
-        p["technical_drawing"], p["images"] = svg, [png]
+        png, sec = railing_drawing(drail, p, OUT_IMG / slugify(sku))
+        p["technical_drawing"], p["images"] = png, [png]
+        render = OUT_IMG / slugify(sku) / "render.webp"  # made by scripts/render-sections.mjs
+        if render.exists():
+            p["images"] = [web_path(render), png]
+            p["image_source"] = "3d-render"
+        if sec:
+            p["section_outline"] = sec
         allp.append(p)
     for sku, p in slim.items():
         if "_slim" in p:

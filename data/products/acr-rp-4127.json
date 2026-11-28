@@ -12,10 +12,11 @@
   "load_capacity_kg": null,
   "dimensions_mm": "215.00, 15.00, 4.00, 51.00, 4.00, 3.00",
   "images": [
+    "/products/acr-rp-4127/render.webp",
     "/products/acr-rp-4127/drawing.webp"
   ],
-  "technical_drawing": "/products/acr-rp-4127/drawing.svg",
-  "image_source": "catalog-crop",
+  "technical_drawing": "/products/acr-rp-4127/drawing.webp",
+  "image_source": "3d-render",
   "features": [],
   "specs": {
     "Section No.": "4127",
@@ -30,6 +31,7 @@
     "max": 14.6
   },
   "die_section_no": "4127",
+  "section_outline": "/products/acr-rp-4127/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,
