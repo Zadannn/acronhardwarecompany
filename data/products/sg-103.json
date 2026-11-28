@@ -1,0 +1,32 @@
+{
+  "sku_code": "SG-103",
+  "slug": "sg-103-square-spigot-4-floor-to-glass-holder-flat",
+  "name": "Square Spigot 4\" – Floor to Glass Holder (Flat)",
+  "category": "railing-profiles",
+  "sub_category": "railing-accessories",
+  "finishes": [
+    "ss-satin"
+  ],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": {
+    "min": 10,
+    "max": 12
+  },
+  "load_capacity_kg": null,
+  "dimensions_mm": "4\" (100 mm) square",
+  "images": [
+    "/products/sg-103/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 1400.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p18",
+  "data_status": "partial"
+}

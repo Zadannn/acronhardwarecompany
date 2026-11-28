@@ -1,0 +1,36 @@
+{
+  "sku_code": "ARHP-1000-CP",
+  "slug": "arhp-1000-cp-ss-304-hydraulic-patch-combo-pack",
+  "name": "SS 304 Hydraulic Patch Combo Pack",
+  "category": "glass-hardware",
+  "sub_category": "floor-springs",
+  "finishes": [],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": 120,
+  "dimensions_mm": null,
+  "images": [
+    "/products/arhp-1000-cp/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Weight Capacity 80 to 120 kgs",
+    "No need to have the pre-set on",
+    "the floor",
+    "Easy Installation with base seat",
+    "adjustable",
+    "Patch (304)",
+    "Pivot (304)",
+    "Handle"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 12625.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p3",
+  "data_status": "complete"
+}

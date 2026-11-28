@@ -1,0 +1,38 @@
+{
+  "sku_code": "ACR-RP-5112",
+  "slug": "acr-rp-5112-base-shoe-profile-sec-5112",
+  "name": "Base Shoe Profile – Sec. 5112",
+  "category": "railing-profiles",
+  "sub_category": "base-shoes",
+  "finishes": [
+    "mill-finish"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": "19.87, 60.20, 3.95, 33.00",
+  "images": [
+    "/products/acr-rp-5112/drawing.webp"
+  ],
+  "technical_drawing": "/products/acr-rp-5112/drawing.svg",
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {
+    "Section No.": "5112",
+    "Weight / 12 ft": "7.080–7.335 kg",
+    "Weight / m (avg)": "1.971 kg",
+    "Standard length": "12 ft (3.66 m)"
+  },
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": {
+    "min": 7.08,
+    "max": 7.335
+  },
+  "die_section_no": "5112",
+  "price_inr": null,
+  "price_unit": "length",
+  "show_price": false,
+  "source_ref": "railing-acron#p6",
+  "data_status": "partial"
+}

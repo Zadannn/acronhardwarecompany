@@ -1,0 +1,31 @@
+{
+  "sku_code": "ARSE-202",
+  "slug": "arse-202-central-seal-transparent-with-soft-lip",
+  "name": "Central Seal – Transparent with Soft Lip",
+  "category": "glass-hardware",
+  "sub_category": "shower-accessories",
+  "finishes": [],
+  "material_grade": null,
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/arse-202/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "mm glass",
+    "Central seal transparent with",
+    "soft lip"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": null,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p12",
+  "data_status": "partial"
+}

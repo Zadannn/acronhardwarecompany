@@ -1,0 +1,29 @@
+{
+  "sku_code": "AR-4112B",
+  "slug": "ar-4112b-glass-door-pull-handle-600-mm-c-c",
+  "name": "Glass Door Pull Handle – 600 mm C/C",
+  "category": "glass-hardware",
+  "sub_category": "door-handles",
+  "finishes": [
+    "ss-satin"
+  ],
+  "material_grade": null,
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": "32 × 600 × 900",
+  "images": [
+    "/products/ar-4112/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 2000,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p13",
+  "data_status": "partial"
+}

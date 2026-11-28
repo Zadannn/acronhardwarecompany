@@ -1,0 +1,32 @@
+{
+  "sku_code": "ARPS-221",
+  "slug": "arps-221-one-way-spider-without-fin",
+  "name": "One Way Spider without fin",
+  "category": "glass-hardware",
+  "sub_category": "spider-fittings",
+  "finishes": [],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/arps-221/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Teflon washers for glass safety",
+    "Installed with Routels",
+    "100mm Arm",
+    "Finish"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 2000.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p14",
+  "data_status": "complete"
+}

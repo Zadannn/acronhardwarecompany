@@ -1,0 +1,33 @@
+{
+  "sku_code": "AR-505",
+  "slug": "ar-505-rectangular-sliding-door-flush-handle-large",
+  "name": "Rectangular Sliding Door Flush Handle (Large)",
+  "category": "glass-hardware",
+  "sub_category": "door-handles",
+  "finishes": [
+    "ss-satin"
+  ],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-505/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Finish : Satin / Glossy",
+    "Material",
+    "Stainless Steel 304 Grade"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 1400.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p13",
+  "data_status": "complete"
+}

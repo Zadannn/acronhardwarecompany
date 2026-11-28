@@ -1,0 +1,38 @@
+{
+  "sku_code": "ACR-RP-4088",
+  "slug": "acr-rp-4088-base-shoe-profile-sec-4088",
+  "name": "Base Shoe Profile – Sec. 4088",
+  "category": "railing-profiles",
+  "sub_category": "base-shoes",
+  "finishes": [
+    "mill-finish"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": "23.10, 72.70, 1.80, 55.60",
+  "images": [
+    "/products/acr-rp-4088/drawing.webp"
+  ],
+  "technical_drawing": "/products/acr-rp-4088/drawing.svg",
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {
+    "Section No.": "4088",
+    "Weight / 12 ft": "10.750–11.100 kg",
+    "Weight / m (avg)": "2.987 kg",
+    "Standard length": "12 ft (3.66 m)"
+  },
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": {
+    "min": 10.75,
+    "max": 11.1
+  },
+  "die_section_no": "4088",
+  "price_inr": null,
+  "price_unit": "length",
+  "show_price": false,
+  "source_ref": "railing-acron#p4",
+  "data_status": "partial"
+}

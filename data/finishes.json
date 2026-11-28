@@ -1,0 +1,13 @@
+[
+  { "id": "ss-satin", "label": "SS Satin", "hex": "#C9CDD2" },
+  { "id": "ss-polish", "label": "SS Polish", "hex": "#E6E9EC", "sheen": true },
+  { "id": "black-matt", "label": "Black Matt", "hex": "#1A1A1A" },
+  { "id": "bright-gold-brush", "label": "Bright Gold Brush", "hex": "#D4AF37" },
+  { "id": "rose-gold-brush", "label": "Rose Gold Brush", "hex": "#C48B7A" },
+  { "id": "champagne-brush", "label": "Champagne Brush", "hex": "#CDB894" },
+  { "id": "gold", "label": "Gold", "hex": "#C9A227", "sheen": true },
+  { "id": "rose-gold", "label": "Rose Gold", "hex": "#B76E79", "sheen": true },
+  { "id": "epoxy-coated", "label": "Epoxy Coated", "hex": "#5E636B" },
+  { "id": "mirror-brass", "label": "Mirror (Brass)", "hex": "#D8B65C", "sheen": true },
+  { "id": "mill-finish", "label": "Mill Finish Aluminium", "hex": "#BFC3C7" }
+]

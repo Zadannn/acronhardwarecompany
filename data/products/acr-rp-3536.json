@@ -1,0 +1,38 @@
+{
+  "sku_code": "ACR-RP-3536",
+  "slug": "acr-rp-3536-base-shoe-profile-sec-3536",
+  "name": "Base Shoe Profile – Sec. 3536",
+  "category": "railing-profiles",
+  "sub_category": "base-shoes",
+  "finishes": [
+    "mill-finish"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": "14.0, 44.0, 2.0, 40.0",
+  "images": [
+    "/products/acr-rp-3536/drawing.webp"
+  ],
+  "technical_drawing": "/products/acr-rp-3536/drawing.svg",
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {
+    "Section No.": "3536",
+    "Weight / 12 ft": "3.650–4.100 kg",
+    "Weight / m (avg)": "1.059 kg",
+    "Standard length": "12 ft (3.66 m)"
+  },
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": {
+    "min": 3.65,
+    "max": 4.1
+  },
+  "die_section_no": "3536",
+  "price_inr": null,
+  "price_unit": "length",
+  "show_price": false,
+  "source_ref": "railing-acron#p5",
+  "data_status": "partial"
+}

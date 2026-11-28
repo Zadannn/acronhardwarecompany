@@ -1,0 +1,47 @@
+{
+  "sku_code": "ACR-SP-SHW-2H1F",
+  "slug": "acr-sp-shw-2h1f-hinge-shower-enclosure-2-1-180",
+  "name": "Hinge Shower Enclosure 2+1 (180°)",
+  "category": "slim-profiles",
+  "sub_category": "shower-enclosures",
+  "finishes": [
+    "black-matt",
+    "bright-gold-brush",
+    "champagne-brush",
+    "rose-gold-brush"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": {
+    "min": 10,
+    "max": 10
+  },
+  "load_capacity_kg": 80,
+  "dimensions_mm": "16×45 / 25×45 profile series",
+  "images": [
+    "/products/acr-sp-shw-2h1f/main.webp"
+  ],
+  "technical_drawing": "/products/acr-sp-shw-2h1f/drawing.webp",
+  "image_source": "catalog-crop",
+  "features": [
+    "Push & Pull System",
+    "Door wt. up to 80kg",
+    "Door wt. up to 80kg",
+    "Glass Thickness 10mm"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [
+    "25×45 Door Jamb",
+    "16×45 Horizontal",
+    "25×45 Vertical",
+    "16×45 Vertical",
+    "Shower Handle",
+    "Hinge"
+  ],
+  "weight_kg_per_12ft": null,
+  "price_inr": null,
+  "price_unit": "set",
+  "show_price": false,
+  "source_ref": "acron-slim-2026#p19",
+  "data_status": "partial"
+}

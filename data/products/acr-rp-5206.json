@@ -1,0 +1,38 @@
+{
+  "sku_code": "ACR-RP-5206",
+  "slug": "acr-rp-5206-top-rail-profile-sec-5206",
+  "name": "Top Rail Profile – Sec. 5206",
+  "category": "railing-profiles",
+  "sub_category": "top-rails",
+  "finishes": [
+    "mill-finish"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": "40.00, 40.00, 1.50, 17.90",
+  "images": [
+    "/products/acr-rp-5206/drawing.webp"
+  ],
+  "technical_drawing": "/products/acr-rp-5206/drawing.svg",
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {
+    "Section No.": "5206",
+    "Weight / 12 ft": "2.830–3.080 kg",
+    "Weight / m (avg)": "0.808 kg",
+    "Standard length": "12 ft (3.66 m)"
+  },
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": {
+    "min": 2.83,
+    "max": 3.08
+  },
+  "die_section_no": "5206",
+  "price_inr": null,
+  "price_unit": "length",
+  "show_price": false,
+  "source_ref": "railing-acron#p2",
+  "data_status": "partial"
+}

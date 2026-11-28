@@ -1,0 +1,37 @@
+{
+  "sku_code": "ARFB-400",
+  "slug": "arfb-400-fin-bracket-400mm",
+  "name": "Fin Bracket 400mm",
+  "category": "glass-hardware",
+  "sub_category": "spider-fittings",
+  "finishes": [],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": {
+    "min": 12,
+    "max": 15
+  },
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/arfb-400/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Stainless Steel Grade 304",
+    "Capsule holes for flexibility in fixing",
+    "Flat base for better holding with door/ceiling",
+    "Three point hold for Fin glass",
+    "Suitable for 12~15mm glass",
+    "Finish : SSS"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 9000.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p16",
+  "data_status": "complete"
+}

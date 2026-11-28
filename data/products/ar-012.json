@@ -1,0 +1,27 @@
+{
+  "sku_code": "AR-012",
+  "slug": "ar-012-frameless-sliding-door-system-ss-304",
+  "name": "Frameless Sliding Door System (SS 304)",
+  "category": "glass-hardware",
+  "sub_category": "sliding-systems",
+  "finishes": [],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-012/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 17000.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p8",
+  "data_status": "partial"
+}

@@ -1,0 +1,31 @@
+{
+  "sku_code": "AR-1206",
+  "slug": "ar-1206-glass-to-glass-180",
+  "name": "Glass to Glass 180°",
+  "category": "glass-hardware",
+  "sub_category": "glass-connectors",
+  "finishes": [
+    "ss-satin"
+  ],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-1206/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "SS 304 Thickness 3mm"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 180.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p10",
+  "data_status": "complete"
+}

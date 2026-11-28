@@ -1,0 +1,27 @@
+{
+  "sku_code": "ARFR-30",
+  "slug": "arfr-30-glass-routel-fixed-flat-head",
+  "name": "Glass Routel – Fixed, Flat Head",
+  "category": "glass-hardware",
+  "sub_category": "spider-fittings",
+  "finishes": [],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/arfr-30/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 1000.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p15",
+  "data_status": "partial"
+}

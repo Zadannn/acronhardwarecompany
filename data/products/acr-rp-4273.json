@@ -1,0 +1,38 @@
+{
+  "sku_code": "ACR-RP-4273",
+  "slug": "acr-rp-4273-base-shoe-profile-sec-4273",
+  "name": "Base Shoe Profile – Sec. 4273",
+  "category": "railing-profiles",
+  "sub_category": "base-shoes",
+  "finishes": [
+    "mill-finish"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": "25.76, 7.20, 101.01, 1.50, 2.80",
+  "images": [
+    "/products/acr-rp-4273/drawing.webp"
+  ],
+  "technical_drawing": "/products/acr-rp-4273/drawing.svg",
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {
+    "Section No.": "4273",
+    "Weight / 12 ft": "1.950–6.280 kg",
+    "Weight / m (avg)": "1.125 kg",
+    "Standard length": "12 ft (3.66 m)"
+  },
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": {
+    "min": 1.95,
+    "max": 6.28
+  },
+  "die_section_no": "4273",
+  "price_inr": null,
+  "price_unit": "length",
+  "show_price": false,
+  "source_ref": "railing-acron#p5",
+  "data_status": "partial"
+}

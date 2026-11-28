@@ -1,0 +1,27 @@
+{
+  "sku_code": "AR-44T",
+  "slug": "ar-44t-aluminium-track-channel-single-door-glass",
+  "name": "Aluminium Track Channel – Single Door Glass",
+  "category": "glass-hardware",
+  "sub_category": "sliding-tracks",
+  "finishes": [],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-44t/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 325.0,
+  "price_unit": "ft",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p17",
+  "data_status": "partial"
+}

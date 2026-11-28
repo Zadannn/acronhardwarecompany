@@ -1,0 +1,48 @@
+{
+  "sku_code": "ACR-SP-SLD-2S1F",
+  "slug": "acr-sp-sld-2s1f-telescopic-sliding-system-2-slide-1-fix",
+  "name": "Telescopic Sliding System – 2 Slide + 1 Fix",
+  "category": "slim-profiles",
+  "sub_category": "sliding-systems",
+  "finishes": [
+    "black-matt",
+    "bright-gold-brush",
+    "champagne-brush",
+    "rose-gold-brush"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": {
+    "min": 10,
+    "max": 10
+  },
+  "load_capacity_kg": 100,
+  "dimensions_mm": "16×45 / 25×45 profile series",
+  "images": [
+    "/products/acr-sp-sld-2s1f/main.webp"
+  ],
+  "technical_drawing": "/products/acr-sp-sld-2s1f/drawing.webp",
+  "image_source": "catalog-crop",
+  "features": [
+    "Double Soft Close System",
+    "Door wt. up to 100kg",
+    "Glass Thickness 10mm",
+    "Door wt. up to 100kg"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [
+    "16×45 Vertical",
+    "16×45 Horizontal",
+    "Sliding Track",
+    "Cover",
+    "Connector",
+    "Sliding Handle",
+    "Sliding Lock"
+  ],
+  "weight_kg_per_12ft": null,
+  "price_inr": null,
+  "price_unit": "set",
+  "show_price": false,
+  "source_ref": "acron-slim-2026#p11",
+  "data_status": "partial"
+}

@@ -1,0 +1,39 @@
+{
+  "sku_code": "ARSP-300",
+  "slug": "arsp-300-splice-plate-300mm",
+  "name": "Splice Plate 300mm",
+  "category": "glass-hardware",
+  "sub_category": "spider-fittings",
+  "finishes": [],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": {
+    "min": 12,
+    "max": 15
+  },
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/arsp-300/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Stainless Steel Grade 304",
+    "holes",
+    "for",
+    "flexibil",
+    "Capsule",
+    "holes",
+    "for",
+    "flexibility in"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 7200.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p16",
+  "data_status": "complete"
+}

@@ -1,0 +1,69 @@
+{
+  "sku_code": "AR-150",
+  "slug": "ar-150-automatic-sliding-door-system",
+  "name": "Automatic Sliding Door System",
+  "category": "glass-hardware",
+  "sub_category": "automatic-doors",
+  "finishes": [],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": 150,
+  "dimensions_mm": "Rail 2000 / 4000",
+  "images": [
+    "/products/ar-150/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "The Microcomputer control adopts German technology, so it can detect weight and size of the door quickly and accurately.",
+    "Optimal parameters can be set for it to keep the door in the best condition.",
+    "Running condition of the door can be remembered, Besides, it has adjusting function and is highly intelligentized.",
+    "The Remote control function, sate and reliable.",
+    "The width power source, low power consumption, efficience high-performance, is stable.",
+    "Adopt brushless DC Motor and turbine worm reducer, high torque, high efficiency, long operating life."
+  ],
+  "specs": {
+    "Loading Capacity": "Up to 150kgs / Up to 2 x 150kgs",
+    "Power Supply": "AC160-250V / 50-60Hz",
+    "Sensor Type": "Compatible with sensors of various models",
+    "DC Motor": "good safety, has encounter obstacles protection detection function. Motor lock function, when door fully / closed, remain closing, need not electric (switch) lock. Half open function, can set opening position freely. / Cooperate with various access control modes. The High quality post-sale service. / 18",
+    "Standard rail length": "2000mm / 4000mm",
+    "Minimum Clear width": "500mm / 1000mm",
+    "Maximum Clear width": "2000mm / 3500mm",
+    "Opening width": "100%(Full open)/20%(Adjustable)",
+    "Opening speed": "100mm-500mm/sec(adjustable)",
+    "Closing speed": "100mm-500mm/sec(adjustable)",
+    "Hold open time": "0-10sec(adjustable)",
+    "Ambient Temp": "−20 °C to +50 °C",
+    "Force needed for manual opening": "40N / 50N"
+  },
+  "variants": [
+    {
+      "label": "Single Door (AR 150-S)",
+      "price_inr": 132500.0
+    },
+    {
+      "label": "Double Door (AR 150-D)",
+      "price_inr": null
+    }
+  ],
+  "system_components": [
+    "Remote",
+    "Sensor",
+    "Timing Belt",
+    "Trolley Pulley",
+    "DoorStoper",
+    "Up and Down Glass Clamp",
+    "Hanging group Control Module",
+    "Motor",
+    "Tension adjusting",
+    "Connection Bracket",
+    "roller and Parts"
+  ],
+  "weight_kg_per_12ft": null,
+  "price_inr": 132500.0,
+  "price_unit": "set",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p19",
+  "data_status": "complete"
+}

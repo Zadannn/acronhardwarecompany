@@ -1,0 +1,50 @@
+{
+  "sku_code": "ACR-SP-SLD-2S2F",
+  "slug": "acr-sp-sld-2s2f-synchro-sliding-system-2-slide-2-fix-two-way",
+  "name": "Synchro Sliding System – 2 Slide + 2 Fix (Two-Way)",
+  "category": "slim-profiles",
+  "sub_category": "sliding-systems",
+  "finishes": [
+    "black-matt",
+    "bright-gold-brush",
+    "champagne-brush",
+    "rose-gold-brush"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": {
+    "min": 10,
+    "max": 10
+  },
+  "load_capacity_kg": 100,
+  "dimensions_mm": "16×45 / 25×45 profile series",
+  "images": [
+    "/products/acr-sp-sld-2s2f/main.webp"
+  ],
+  "technical_drawing": "/products/acr-sp-sld-2s2f/drawing.webp",
+  "image_source": "catalog-crop",
+  "features": [
+    "Two Way Opening",
+    "Double Soft Close System",
+    "Door wt. up to 100kg",
+    "Glass Thickness 10mm",
+    "Door wt. up to 100kg"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [
+    "16×45 Vertical",
+    "16×45 Horizontal",
+    "Sliding Track",
+    "Cover",
+    "Roller",
+    "Connector",
+    "Sliding Handle",
+    "Sliding Lock"
+  ],
+  "weight_kg_per_12ft": null,
+  "price_inr": null,
+  "price_unit": "set",
+  "show_price": false,
+  "source_ref": "acron-slim-2026#p14",
+  "data_status": "partial"
+}

@@ -1,0 +1,38 @@
+{
+  "sku_code": "ACR-RP-4407",
+  "slug": "acr-rp-4407-top-rail-profile-sec-4407",
+  "name": "Top Rail Profile – Sec. 4407",
+  "category": "railing-profiles",
+  "sub_category": "top-rails",
+  "finishes": [
+    "mill-finish"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": "36.20, 4.80, 5.20, 41.90, Ø5.00, 20.10",
+  "images": [
+    "/products/acr-rp-4407/drawing.webp"
+  ],
+  "technical_drawing": "/products/acr-rp-4407/drawing.svg",
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {
+    "Section No.": "4407",
+    "Weight / 12 ft": "7.000–7.350 kg",
+    "Weight / m (avg)": "1.962 kg",
+    "Standard length": "12 ft (3.66 m)"
+  },
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": {
+    "min": 7.0,
+    "max": 7.35
+  },
+  "die_section_no": "4407",
+  "price_inr": null,
+  "price_unit": "length",
+  "show_price": false,
+  "source_ref": "railing-acron#p2",
+  "data_status": "partial"
+}

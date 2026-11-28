@@ -1,0 +1,253 @@
+{
+  "_doc": "Human-curated corrections applied by scripts/build_products.py. code_fixes: OCR code -> real code. products: per-SKU field overrides (merged last). Keep this small; everything else is parsed.",
+  "code_fixes": {
+    "ARR8000": "AR-8000",
+    "ARSOOO": "AR-8000",
+    "ARS000": "AR-8000",
+    "ARDI28": "ARDL-28",
+    "ARO09": "AR-009",
+    "AR009": "AR-009",
+    "ARDLO96": "ARDL-096",
+    "ARPFO42": "ARPF-042",
+    "ARPFS09": "ARPF-509",
+    "ARA1536": "AR-4153C",
+    "ARDE2S": "ARDL-25",
+    "ARSE2O2": "ARSE-202"
+  },
+  "products": {
+    "ARDL-25": {
+      "data_status": "needs-review",
+      "_note": "code OCR'd as 'AR DE2S'; inferred from sequence"
+    },
+    "AR-4153C": {
+      "data_status": "needs-review",
+      "_note": "code OCR'd as 'AR A1536'; inferred from sequence"
+    },
+    "AR-022": {
+      "name": "Sliding Door Roller – Big Wheel"
+    },
+    "AR-024": {
+      "name": "Sliding Door Roller – Small Wheel"
+    },
+    "ARSR-002": {
+      "name": "Sliding Door Roller Set (SS 304)"
+    },
+    "AR-012": {
+      "name": "Frameless Sliding Door System (SS 304)"
+    },
+    "AR-4112": {
+      "name": "Glass Door Pull Handle – 305 mm C/C"
+    },
+    "AR-4112A": {
+      "name": "Glass Door Pull Handle – 450 mm C/C"
+    },
+    "AR-4113": {
+      "name": "D Handle – 300 mm C/C"
+    },
+    "AR-4114": {
+      "name": "Glass Door Pull Handle – 305 mm C/C (Premium)"
+    },
+    "AR-4115": {
+      "name": "Glass Door Pull Handle – 300 mm C/C (25 mm)"
+    },
+    "AR-4154": {
+      "name": "Glass Door Handle with Lock – 1125 mm C/C"
+    },
+    "AR-150": {
+      "name": "Automatic Sliding Door System"
+    },
+    "ARPF-10": {
+      "name": "Top Patch – Heavy Duty"
+    },
+    "ARPF-20": {
+      "name": "Bottom Patch – Heavy Duty"
+    },
+    "ARPF-509": {
+      "name": "Over Panel / Side Panel Connector Patch – Small L",
+      "data_status": "needs-review",
+      "_note": "code OCR'd as 'AR PFS09'"
+    },
+    "ARPF-040": {
+      "name": "Over Panel / Side Panel Connecting Patch – Big L"
+    },
+    "ARPF-510": {
+      "name": "Over Panel Connector for Back Doors"
+    },
+    "ARPF-511": {
+      "name": "Over Panel Patch for Side Wall"
+    },
+    "ARPF-042": {
+      "name": "Over Panel / Side Panel Connector with Fin Fitting (R/L)"
+    },
+    "AR-1201": {
+      "name": "Fixed Floor Mounting Connector"
+    },
+    "AR-08": {
+      "name": "Reinforcing Bar Support"
+    },
+    "AR-009": {
+      "name": "Pipe Connector (Brass, Ø19 mm)"
+    },
+    "AR-010": {
+      "name": "Tee Pipe Connector (Brass, Ø19 mm)"
+    },
+    "AR-07": {
+      "name": "Reinforcing Bar (Brass, Ø19 mm)"
+    },
+    "ARSE-201": {
+      "name": "Shower Seal 180° – Side Panel to Door"
+    },
+    "ARSE-202": {
+      "name": "Central Seal – Transparent with Soft Lip"
+    },
+    "ARSE-206": {
+      "name": "Magnet Seal 90° (Pair)"
+    },
+    "ARSE-207": {
+      "name": "Side Seal"
+    },
+    "ARSE-208": {
+      "name": "Magnet Seal 180° (Pair)"
+    },
+    "ARSE-213": {
+      "name": "Shower Seal",
+      "data_status": "needs-review"
+    },
+    "ARSE-214": {
+      "name": "F Seal"
+    },
+    "AR-4153": {
+      "name": "Glass Door Pull Handle – 152 × 457 mm (6\"×18\")",
+      "dimensions_mm": "19 × 152 × 457"
+    },
+    "AR-4153A": {
+      "name": "Glass Door Pull Handle – 135 × 435 mm",
+      "dimensions_mm": "19 × 150 × 450"
+    },
+    "AR-4153B": {
+      "name": "Glass Door Pull Handle – 130 × 385 mm",
+      "dimensions_mm": "19 × 152 × 457"
+    },
+    "AR-503": {
+      "name": "Round Glass Knob Handle – Ø50 mm"
+    },
+    "AR-504": {
+      "name": "Rectangular Sliding Door Flush Handle"
+    },
+    "AR-505": {
+      "name": "Rectangular Sliding Door Flush Handle (Large)"
+    },
+    "ARCA-95": {
+      "name": "Spider Connector Assembly (SS 304 / MS Weld Base)"
+    },
+    "ARFR-30": {
+      "name": "Glass Routel – Fixed, Flat Head"
+    },
+    "ARFR-ST31": {
+      "name": "Glass Routel – Fixed, Countersunk"
+    },
+    "ARAR-36": {
+      "name": "Glass Routel – Articulated, Flat Head"
+    },
+    "ARAR-ST37": {
+      "name": "Glass Routel – Articulated, Countersunk"
+    },
+    "AR-44T": {
+      "name": "Aluminium Track Channel – Single Door Glass"
+    },
+    "AR-44T-2": {
+      "name": "Aluminium Sliding Track – Fix + Door Glass"
+    },
+    "AR-44T-3": {
+      "name": "Aluminium Sliding Track – Double Door Glass"
+    },
+    "AR-SCH-1": {
+      "name": "Wall to Track Clamp"
+    },
+    "AR-SCH-2": {
+      "name": "Glass to Track Clamp"
+    },
+    "AR-502": {
+      "name": "Top Pivot (SS 304)"
+    },
+    "ARAP-503": {
+      "name": "Top / Bottom Arm Pivot (Mild Steel)"
+    },
+    "AR-8000-CP": {
+      "variants": [
+        {
+          "label": "Epoxy Coated",
+          "finish": "epoxy-coated",
+          "price_inr": 8200
+        },
+        {
+          "label": "Gold",
+          "finish": "gold",
+          "price_inr": 11550
+        },
+        {
+          "label": "Rose Gold",
+          "finish": "rose-gold",
+          "price_inr": 11550
+        },
+        {
+          "label": "Black",
+          "finish": "black-matt",
+          "price_inr": 10700
+        }
+      ],
+      "finishes": [
+        "epoxy-coated",
+        "gold",
+        "rose-gold",
+        "black-matt"
+      ]
+    }
+  },
+  "extra_products": [
+    {
+      "sku_code": "AR-4112B",
+      "name": "Glass Door Pull Handle – 600 mm C/C",
+      "category": "glass-hardware",
+      "sub_category": "door-handles",
+      "finishes": [
+        "ss-satin"
+      ],
+      "material_grade": null,
+      "glass_thickness_mm": null,
+      "load_capacity_kg": null,
+      "dimensions_mm": "32 × 600 × 900",
+      "features": [],
+      "variants": [],
+      "price_inr": 2000,
+      "price_unit": "pc",
+      "source_ref": "acron-catalog-2022#p13",
+      "images": [
+        "/products/ar-4112/main.webp"
+      ],
+      "data_status": "partial"
+    },
+    {
+      "sku_code": "AR-4112C",
+      "name": "Glass Door Pull Handle – 900 mm C/C",
+      "category": "glass-hardware",
+      "sub_category": "door-handles",
+      "finishes": [
+        "ss-satin"
+      ],
+      "material_grade": null,
+      "glass_thickness_mm": null,
+      "load_capacity_kg": null,
+      "dimensions_mm": "32 × 900 × 1200",
+      "features": [],
+      "variants": [],
+      "price_inr": 2600,
+      "price_unit": "pc",
+      "source_ref": "acron-catalog-2022#p13",
+      "images": [
+        "/products/ar-4112/main.webp"
+      ],
+      "data_status": "partial"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "sku_code": "ACR-RP-4763",
+  "slug": "acr-rp-4763-top-rail-profile-sec-4763",
+  "name": "Top Rail Profile – Sec. 4763",
+  "category": "railing-profiles",
+  "sub_category": "top-rails",
+  "finishes": [
+    "mill-finish"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": "53.00, 6.10, 63.85, 63.70, 19.80",
+  "images": [
+    "/products/acr-rp-4763/drawing.webp"
+  ],
+  "technical_drawing": "/products/acr-rp-4763/drawing.svg",
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {
+    "Section No.": "4763",
+    "Weight / 12 ft": "12.500–12.900 kg",
+    "Weight / m (avg)": "3.472 kg",
+    "Standard length": "12 ft (3.66 m)"
+  },
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": {
+    "min": 12.5,
+    "max": 12.9
+  },
+  "die_section_no": "4763",
+  "price_inr": null,
+  "price_unit": "length",
+  "show_price": false,
+  "source_ref": "railing-acron#p2",
+  "data_status": "partial"
+}

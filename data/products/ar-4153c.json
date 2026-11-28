@@ -1,0 +1,29 @@
+{
+  "sku_code": "AR-4153C",
+  "slug": "ar-4153c-hole-to-hole-152-x-457-mm",
+  "name": "Hole to Hole 152 x 457 mm",
+  "category": "glass-hardware",
+  "sub_category": "door-handles",
+  "finishes": [
+    "ss-satin"
+  ],
+  "material_grade": null,
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-4153c/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": null,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p13",
+  "data_status": "needs-review"
+}

@@ -1,0 +1,32 @@
+{
+  "sku_code": "ARDL-096",
+  "slug": "ardl-096-glass-door-lock-with-mortise-lock-handle",
+  "name": "Glass Door Lock with Mortise Lock & Handle",
+  "category": "glass-hardware",
+  "sub_category": "glass-door-locks",
+  "finishes": [
+    "ss-satin"
+  ],
+  "material_grade": null,
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ardl-096/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Door Thickness 10mm",
+    "Satin Finish"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 8750.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p9",
+  "data_status": "partial"
+}

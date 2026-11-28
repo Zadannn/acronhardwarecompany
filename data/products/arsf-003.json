@@ -1,0 +1,33 @@
+{
+  "sku_code": "ARSF-003",
+  "slug": "arsf-003-two-way-spider-with-fin-180",
+  "name": "Two Way Spider with fin 180°",
+  "category": "glass-hardware",
+  "sub_category": "spider-fittings",
+  "finishes": [],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/arsf-003/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Teflon washers for glass safety",
+    "Installed with Routels",
+    "High Quality Material",
+    "Finish",
+    "SSS"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 3400.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p14",
+  "data_status": "complete"
+}

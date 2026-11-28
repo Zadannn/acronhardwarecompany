@@ -1,0 +1,38 @@
+{
+  "sku_code": "AR-9000-CP",
+  "slug": "ar-9000-cp-floor-spring-combo-pack-ar-9000",
+  "name": "Floor Spring Combo Pack AR-9000",
+  "category": "glass-hardware",
+  "sub_category": "floor-springs",
+  "finishes": [
+    "epoxy-coated"
+  ],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": 150,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-9000-cp/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Weight Capacity 150 kgs",
+    "Door Width: 1000 -— 1100mm",
+    "Double Spring Mechanism",
+    "Epoxy Coated",
+    "German Technology",
+    "S uper Spring Mechanism",
+    "Patch (304)",
+    "Lock Patch (304)"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 10875.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p2",
+  "data_status": "complete"
+}

@@ -1,0 +1,32 @@
+{
+  "sku_code": "ARSE-208",
+  "slug": "arse-208-magnet-seal-180-pair",
+  "name": "Magnet Seal 180° (Pair)",
+  "category": "glass-hardware",
+  "sub_category": "shower-accessories",
+  "finishes": [],
+  "material_grade": null,
+  "glass_thickness_mm": {
+    "min": 10,
+    "max": 12
+  },
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/arse-208/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Transparent supplied in pairs"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 725.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p12",
+  "data_status": "partial"
+}

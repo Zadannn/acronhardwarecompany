@@ -1,0 +1,33 @@
+{
+  "sku_code": "AR-8000",
+  "slug": "ar-8000-floor-spring-ar-8000-spring-only",
+  "name": "Floor Spring AR-8000 (Spring Only)",
+  "category": "glass-hardware",
+  "sub_category": "floor-springs",
+  "finishes": [
+    "epoxy-coated"
+  ],
+  "material_grade": null,
+  "glass_thickness_mm": null,
+  "load_capacity_kg": 120,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-8000/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Door Width: 1000 —-1100mm",
+    "Double Spring Mechanism",
+    "Epoxy Coated"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 4250.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p4",
+  "data_status": "partial"
+}
