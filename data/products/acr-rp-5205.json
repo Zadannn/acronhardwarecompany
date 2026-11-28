@@ -10,7 +10,7 @@
   "material_grade": "Aluminium",
   "glass_thickness_mm": null,
   "load_capacity_kg": null,
-  "dimensions_mm": "50.00, 50.00, 17.90",
+  "dimensions_mm": "50.00, 50.00, 1.50, 17.90",
   "images": [
     "/products/acr-rp-5205/render.webp",
     "/products/acr-rp-5205/drawing.webp"

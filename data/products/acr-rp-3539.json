@@ -10,7 +10,7 @@
   "material_grade": "Aluminium",
   "glass_thickness_mm": null,
   "load_capacity_kg": null,
-  "dimensions_mm": "48.0, 24.0, 24.0",
+  "dimensions_mm": "48.0, 1.00, 24.0, 24.0",
   "images": [
     "/products/acr-rp-3539/render.webp",
     "/products/acr-rp-3539/drawing.webp"

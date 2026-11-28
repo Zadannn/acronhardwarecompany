@@ -10,7 +10,7 @@
   "material_grade": "Aluminium",
   "glass_thickness_mm": null,
   "load_capacity_kg": null,
-  "dimensions_mm": "13.00, 40.10, 1.00, 1.70, 35.10",
+  "dimensions_mm": "40.10, 13.00, 40.10, 1.00, 1.70, 35.10",
   "images": [
     "/products/acr-rp-4330/render.webp",
     "/products/acr-rp-4330/drawing.webp"

@@ -10,7 +10,7 @@
   "material_grade": "Aluminium",
   "glass_thickness_mm": null,
   "load_capacity_kg": null,
-  "dimensions_mm": "3.80, 95.60, 33.30",
+  "dimensions_mm": "6.00, 3.80, 95.60, 33.30",
   "images": [
     "/products/acr-rp-4274/render.webp",
     "/products/acr-rp-4274/drawing.webp"

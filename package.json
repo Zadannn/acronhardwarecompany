@@ -10,7 +10,7 @@
     "data:build": "python3 -I scripts/build_products.py",
     "validate:data": "tsx scripts/validate-products.ts",
     "prebuild": "npm run validate:data",
-    "build:catalogs": "echo \"Phase 4: Typst catalog engine not built yet\" && exit 1",
+    "build:catalogs": "npm run validate:data && tsx scripts/build-catalogs.ts",
     "images:render": "node scripts/render-sections.mjs"
   },
   "dependencies": {
@@ -36,6 +36,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
+    "sharp": "^0.35.5",
     "tailwindcss": "4.3.3",
     "three": "^0.180.0",
     "tsx": "^4.23.15",

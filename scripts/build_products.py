@@ -529,8 +529,8 @@ def parse_railing():
             cxs = [(r.x0 + r.x1) / 2 for r, _ in row]
             ytop = max(r.y1 for r, _ in rows[ri - 1]) + 16 if ri else 62
             for i, (r, sec) in enumerate(row):
-                xl = (cxs[i - 1] + cxs[i]) / 2 if i else 8
-                xr = (cxs[i] + cxs[i + 1]) / 2 if i + 1 < len(row) else page.rect.width - 8
+                xl = (cxs[i - 1] + cxs[i]) / 2 - 10 if i else 8  # 10pt overlap: dimension text overhangs cell
+                xr = (cxs[i] + cxs[i + 1]) / 2 + 10 if i + 1 < len(row) else page.rect.width - 8
                 cells[sec] = pymupdf.Rect(xl, ytop, xr, r.y1 + 15)
         for r, sec in labels:
             cx = (r.x0 + r.x1) / 2
@@ -645,8 +645,11 @@ def parse_slim():
             if ln.isupper() or len(ln) < 8:
                 continue
             m = re.search(r"(Push\s*(?:&|or)\s*(?:Pull|Fold)\s*System|Double Soft Close System|Dual Slide Opening|Two Way Opening|Biometric Lock Possible|Door wt\.?\s*upto\s*\d+\s*kg|Glass Thickness\s*\d+\s*mm)", ln, re.I)
-            if m and m.group(1) not in feats:
-                feats.append(re.sub(r"\s+", " ", m.group(1)).replace("upto", "up to"))
+            if m:
+                f = re.sub(r"\s+", " ", m.group(1)).replace("upto", "up to")
+                f = re.sub(r"(\d)\s*kg", r"\1 kg", f)
+                if f.lower() not in {x.lower() for x in feats}:
+                    feats.append(f)
         spec = mine_specs(txt)
         load = max([int(x) for x in re.findall(r"wt\.?\s*upto\s*(\d+)", txt, re.I)] or [0]) or None
         glass = {"min": 10, "max": 10} if re.search(r"Thickness\s*10", txt) or sub != "ghost-fitting" else None

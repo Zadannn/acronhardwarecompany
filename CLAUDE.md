@@ -1,11 +1,11 @@
 # CLAUDE.md — Acron Hardware Company
 
-Website and PDF catalogs for **Acron Hardware Company** (https://acronhardwarecompany.com): glass hardware, slim aluminium profiles and glass railing profiles. Read `AGENTS.md` too, because Next.js 16 has breaking changes and its docs are in `node_modules/next/dist/docs/`.
+Website and PDF catalogs for **Acron Hardware Company** (https://acronhardwarecompany.com): glass hardware, slim aluminium profiles and glass railing profiles. Day-to-day SKU tasks: follow `GROKBOT_GUIDE.md`. Read `AGENTS.md` too, because Next.js 16 has breaking changes and its docs are in `node_modules/next/dist/docs/`.
 
 ## Stack
 - Next.js 16 (App Router, Turbopack, Cache Components) · React 19 · TypeScript · Tailwind CSS 4
 - shadcn/ui (`radix-nova` style, components in `src/components/ui/`). Add new ones with `npx shadcn@latest add <name>`.
-- Zod 4 (schema) · Fuse.js (client search) · Typst (PDF catalogs, Phase 4)
+- Zod 4 (schema) · Fuse.js (client search) · Typst 0.13+ CLI (PDF catalogs and TDS)
 - Python 3 + PyMuPDF + Tesseract for catalog extraction (scripts only, not at runtime)
 
 ## Single source of truth
@@ -35,7 +35,7 @@ Next 16 Cache Components is on: no `new Date()`/`Math.random()` in server compon
 | `npm run validate:data` | Zod-validates every product JSON, plus duplicate, taxonomy and image-exists checks |
 | `npm run data:build` | Regenerates products from the raw PDFs (needs `reference_assets/`; see below) |
 | `npm run images:render` | three.js + headless Chromium: extrudes each railing `section.svg` into `render.webp` (re-run `data:build` afterwards) |
-| `npm run build:catalogs` | Typst → `public/catalogs/*.pdf` (Phase 4) |
+| `npm run build:catalogs` | Typst → `public/catalogs/*.pdf` + `public/tds/<slug>.pdf` (flags: `-- --no-tds`, `-- --only=SKU`) |
 | `npm run lint` | ESLint |
 
 ## Product schema (key fields)
@@ -65,6 +65,12 @@ Prices are stored but hidden: a price renders only if `site.showPrices && produc
 - `scripts/build_products.py`: OCR word positions + table rules + vector text → product JSON and images (OCR cached in `extracted/_ocr_cache/`)
 - Run Python with `python3 -I`. Needs `pip install pymupdf pillow numpy` and `apt install tesseract-ocr potrace`.
 - `reference_assets/` (raw PDFs from Google Drive) and `extracted/` are **gitignored**, so re-download them before running `data:build`. The direct download is `https://drive.usercontent.google.com/download?id=<ID>&export=download&confirm=t`; file IDs are listed in `PRODUCT_AUDIT.md`.
+
+## Catalog engine (Typst)
+`scripts/build-catalogs.ts` validates the product data, converts WebP to JPEG in `.catalog-cache/` (Typst can't read WebP), writes
+per-catalog JSON, then runs `typst compile` on `catalog-templates/catalog.typ` (cover, TOC, H1 category / H2 sub-category,
+3-column SKU cards) and `tds.typ` (one page per SKU). Shared tokens and components are in `catalog-templates/lib.typ`, and
+fonts are in `catalog-templates/fonts/`. Company info comes from `src/lib/site.ts`. The generated PDFs are committed.
 
 ## Design rules (approved; full spec in DESIGN_TOKENS.md)
 - One light theme. Tokens live in `src/app/globals.css` (`--primary` Acron red `#D4141C`, `--surface`, `--graphite`, `--whatsapp`).
