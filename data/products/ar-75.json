@@ -1,7 +1,7 @@
 {
   "sku_code": "AR-75",
-  "slug": "ar-75-floor-spring-ar-75-spring-only",
-  "name": "Floor Spring AR-75 (Spring Only)",
+  "slug": "ar-75-ar-75-floor-spring-90-kg",
+  "name": "AR-75 Floor Spring — 90 kg",
   "category": "glass-hardware",
   "sub_category": "floor-springs",
   "finishes": [
@@ -17,11 +17,16 @@
   "technical_drawing": null,
   "image_source": "catalog-crop",
   "features": [
-    "Door Width: 700 —- 900mm",
-    "Single Spring Mechanism",
-    "Epoxy Coated"
+    "Load capacity 60–90 kg",
+    "Door width 700–900 mm",
+    "Single-spring mechanism",
+    "Epoxy-coated body"
   ],
-  "specs": {},
+  "specs": {
+    "Door width": "700–900 mm",
+    "Mechanism": "Single spring",
+    "Supplied as": "Spring only"
+  },
   "variants": [],
   "system_components": [],
   "weight_kg_per_12ft": null,
@@ -29,5 +34,5 @@
   "price_unit": "pc",
   "show_price": false,
   "source_ref": "acron-catalog-2022#p4",
-  "data_status": "partial"
+  "data_status": "complete"
 }

@@ -1,7 +1,7 @@
 {
   "sku_code": "AR-9000",
-  "slug": "ar-9000-floor-spring-ar-9000-spring-only",
-  "name": "Floor Spring AR-9000 (Spring Only)",
+  "slug": "ar-9000-ar-9000-floor-spring-150-kg",
+  "name": "AR-9000 Floor Spring — 150 kg",
   "category": "glass-hardware",
   "sub_category": "floor-springs",
   "finishes": [
@@ -17,13 +17,16 @@
   "technical_drawing": null,
   "image_source": "catalog-crop",
   "features": [
-    "Door Width: 1000 —-1100mm",
-    "Double Spring Mechanism",
-    "German Technology",
-    "Epoxy Coated A",
-    "§ uper Spring Mechanism"
+    "Heavy-duty load capacity up to 150 kg",
+    "Door width 1000–1100 mm",
+    "Double super-spring mechanism, German technology",
+    "SS 304 cover plate"
   ],
-  "specs": {},
+  "specs": {
+    "Door width": "1000–1100 mm",
+    "Mechanism": "Double super spring (German technology)",
+    "Supplied as": "Spring with SS 304 cover plate"
+  },
   "variants": [],
   "system_components": [],
   "weight_kg_per_12ft": null,
@@ -31,5 +34,5 @@
   "price_unit": "pc",
   "show_price": false,
   "source_ref": "acron-catalog-2022#p4",
-  "data_status": "partial"
+  "data_status": "complete"
 }

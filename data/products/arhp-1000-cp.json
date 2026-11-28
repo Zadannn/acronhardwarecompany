@@ -1,7 +1,7 @@
 {
   "sku_code": "ARHP-1000-CP",
-  "slug": "arhp-1000-cp-ss-304-hydraulic-patch-combo-pack",
-  "name": "SS 304 Hydraulic Patch Combo Pack",
+  "slug": "arhp-1000-cp-arhp-1000-hydraulic-patch-combo-pack-120-kg",
+  "name": "ARHP-1000 Hydraulic Patch Combo Pack — 120 kg",
   "category": "glass-hardware",
   "sub_category": "floor-springs",
   "finishes": [],
@@ -15,16 +15,17 @@
   "technical_drawing": null,
   "image_source": "catalog-crop",
   "features": [
-    "Weight Capacity 80 to 120 kgs",
-    "No need to have the pre-set on",
-    "the floor",
-    "Easy Installation with base seat",
-    "adjustable",
-    "Patch (304)",
-    "Pivot (304)",
-    "Handle"
+    "SS 304 hydraulic patch — no floor cut-out needed",
+    "Load capacity 80–120 kg",
+    "Easy installation with base seat",
+    "Adjustable closing",
+    "Complete set with SS 304 top patch, lock patch, pivot & handle"
   ],
-  "specs": {},
+  "specs": {
+    "Type": "Hydraulic patch (surface mounted)",
+    "Mechanism": "Hydraulic, adjustable",
+    "Combo includes": "SS 304 top patch, lock patch, pivot, handle"
+  },
   "variants": [],
   "system_components": [],
   "weight_kg_per_12ft": null,

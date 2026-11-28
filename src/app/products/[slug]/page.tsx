@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Download, FileText, Phone } from "lucide-react";
+import { WhatsAppIcon } from "@/components/icons";
 import { InquiryPanel } from "@/components/inquiry-panel";
 import { JsonLd } from "@/components/json-ld";
 import { ProductCard } from "@/components/product-card";
@@ -18,7 +19,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Table, TableBody, TableCell, TableHead, TableRow } from "@/components/ui/table";
 import { labels, publicFileExists, summaries, tdsPath } from "@/lib/catalog";
-import { glassLabel, inr, priceVisible, productHref } from "@/lib/format";
+import { glassLabel, inquiryText, inr, priceVisible, productHref } from "@/lib/format";
 import { getProduct, getProducts } from "@/lib/products";
 import type { Finish, Product } from "@/lib/schema";
 import { site, whatsappLink } from "@/lib/site";
@@ -96,7 +97,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
   };
 
   return (
-    <main className="mx-auto w-full max-w-7xl px-4 py-8 sm:px-8 sm:py-10">
+    <main className="mx-auto w-full max-w-7xl px-4 pt-8 pb-24 sm:px-8 sm:pt-10 lg:pb-10">
       <Breadcrumb>
         <BreadcrumbList>
           <BreadcrumbItem>
@@ -224,6 +225,16 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
           </ul>
         </section>
       )}
+      <div className="fixed inset-x-0 bottom-0 z-30 flex gap-2 border-t bg-background/95 p-3 backdrop-blur lg:hidden">
+        <Button asChild variant="outline" className="h-11 flex-none">
+          <a href={`tel:${site.phoneE164}`} aria-label="Call"><Phone className="size-4" /></a>
+        </Button>
+        <Button asChild className="h-11 flex-1 bg-whatsapp text-white hover:bg-whatsapp/90">
+          <a href={whatsappLink(inquiryText({ sku: p.sku_code, name: p.name, url }))} target="_blank" rel="noopener">
+            <WhatsAppIcon className="size-5" /> Get bulk quote · {p.sku_code}
+          </a>
+        </Button>
+      </div>
       <JsonLd data={productLd} />
       <JsonLd data={crumbsLd} />
     </main>

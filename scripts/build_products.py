@@ -89,6 +89,7 @@ def clean(line):
     line = line.replace("S.S", "SS").replace("§.S", "SS").replace("5S 304", "SS 304").replace("$s 304", "SS 304")
     line = line.replace("SSS 304", "SS 304").replace("Spice Plate", "Splice Plate").replace("Connter Sunk", "Countersunk")
     line = line.replace("Blot", "Bolt").replace("Proxy Coated", "Epoxy Coated").replace("Suppor ", "Support ")
+    line = re.sub(r"\s*[—–-]{1,3}\s*(?=\d)", "–", line) if re.search(r"\d\s*[—–-]{1,3}\s*\d", line) else line  # "700 —- 900" -> "700–900"
     return re.sub(r"(\d)\s*0\b(?=\s*Hinge|$)", r"\1°", line) if False else line
 
 
@@ -437,7 +438,13 @@ def crop_2022(doc, p, slug_dir):
         rect = pymupdf.Rect(rect.x0 + rect.width * fr[0], rect.y0 + rect.height * fr[1],
                             rect.x0 + rect.width * fr[2], rect.y0 + rect.height * fr[3])
     img = render_clip(page, rect, dpi=250)
-    img = square_on_white(trim_white(strip_red(img)))
+    keep_red = OVR["products"].get(p["sku_code"], {}).get("_keep_red")  # product itself has red parts
+    img = trim_white(img if keep_red else strip_red(img))
+    if not DRY:  # raw cleaned crop, input for scripts/enhance-images.py (AI upscale + studio cut-out)
+        raw = ROOT / "extracted" / "_crops" / f"{slugify(p['sku_code'])}.png"
+        raw.parent.mkdir(parents=True, exist_ok=True)
+        img.save(raw)
+    img = square_on_white(img)
     out = slug_dir / "main.webp"
     save_webp(img, out)
     return [web_path(out)]
@@ -451,13 +458,17 @@ def strip_red(img):
     import numpy as np
     arr = np.asarray(img.convert("RGB")).astype(int)
     r, g, b = arr[..., 0], arr[..., 1], arr[..., 2]
-    red = ((r > 140) & (r - g > 60) & (r - b > 60)) | ((r > 170) & (r - g > 18) & (r - b > 18)) | ((r > 185) & (r - (g + b) / 2 > 6))
+    from scipy import ndimage
+    pale = ((r > 170) & (r - g > 18) & (r - b > 18)) | ((r > 185) & (r - (g + b) / 2 > 6))
+    lab, _ = ndimage.label(pale)  # pale pinks / near-white only count when connected to the border (= background)
+    edge = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+    bg_pale = np.isin(lab, list(edge))
+    red = ((r > 140) & (r - g > 60) & (r - b > 60)) | bg_pale
     # grow mask by 2px to catch anti-aliased edges
     m = red.copy()
     for dy, dx in ((1, 0), (-1, 0), (0, 1), (0, -1), (2, 0), (-2, 0), (0, 2), (0, -2)):
         m |= np.roll(np.roll(red, dy, 0), dx, 1)
     arr[m] = 255
-    arr[arr.min(axis=2) > 222] = 255  # flatten paper texture / logo ghost speckle to pure white
     # erase table rules: rows/cols that are >60% dark across the crop
     dark = arr.mean(axis=2) < 140
     arr[dark.mean(axis=1) > 0.85, :] = 255

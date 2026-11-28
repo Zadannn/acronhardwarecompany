@@ -201,7 +201,140 @@
         "gold",
         "rose-gold",
         "black-matt"
-      ]
+      ],
+      "name": "AR-8000 Floor Spring Combo Pack — 120 kg",
+      "load_capacity_kg": 120,
+      "features": [
+        "Load capacity up to 120 kg",
+        "Door width 1000–1100 mm",
+        "Double-spring mechanism",
+        "Available in Epoxy, Gold, Rose Gold & Black",
+        "Complete set with SS 304 top patch, bottom patch, lock patch, pivot & handle"
+      ],
+      "specs": {
+        "Door width": "1000–1100 mm",
+        "Mechanism": "Double spring",
+        "Combo includes": "SS 304 top patch, bottom patch, lock patch, pivot & handle"
+      },
+      "data_status": "complete"
+    },
+    "AR-75-CP": {
+      "name": "AR-75 Floor Spring Combo Pack — 80 kg",
+      "load_capacity_kg": 80,
+      "features": [
+        "Load capacity 60–80 kg",
+        "Door width 700–900 mm",
+        "Single-spring mechanism",
+        "Epoxy-coated body",
+        "Complete set: top patch, bottom patch, lock patch, pivot & handle"
+      ],
+      "specs": {
+        "Door width": "700–900 mm",
+        "Mechanism": "Single spring",
+        "Combo includes": "Top patch, bottom patch, lock patch, pivot, handle"
+      },
+      "data_status": "complete"
+    },
+    "AR-9000-CP": {
+      "name": "AR-9000 Floor Spring Combo Pack — 150 kg",
+      "load_capacity_kg": 150,
+      "features": [
+        "Heavy-duty load capacity up to 150 kg",
+        "Door width 1000–1100 mm",
+        "Double super-spring mechanism, German technology",
+        "Epoxy-coated body",
+        "Complete set with SS 304 top patch, bottom patch, lock patch, pivot & handle"
+      ],
+      "specs": {
+        "Door width": "1000–1100 mm",
+        "Mechanism": "Double super spring (German technology)",
+        "Combo includes": "SS 304 top patch, bottom patch, lock patch, pivot & handle"
+      },
+      "data_status": "complete"
+    },
+    "ARHP-1000-CP": {
+      "name": "ARHP-1000 Hydraulic Patch Combo Pack — 120 kg",
+      "load_capacity_kg": 120,
+      "features": [
+        "SS 304 hydraulic patch — no floor cut-out needed",
+        "Load capacity 80–120 kg",
+        "Easy installation with base seat",
+        "Adjustable closing",
+        "Complete set with SS 304 top patch, lock patch, pivot & handle"
+      ],
+      "specs": {
+        "Type": "Hydraulic patch (surface mounted)",
+        "Mechanism": "Hydraulic, adjustable",
+        "Combo includes": "SS 304 top patch, lock patch, pivot, handle"
+      },
+      "data_status": "complete"
+    },
+    "AR-75": {
+      "name": "AR-75 Floor Spring — 90 kg",
+      "load_capacity_kg": 90,
+      "features": [
+        "Load capacity 60–90 kg",
+        "Door width 700–900 mm",
+        "Single-spring mechanism",
+        "Epoxy-coated body"
+      ],
+      "specs": {
+        "Door width": "700–900 mm",
+        "Mechanism": "Single spring",
+        "Supplied as": "Spring only"
+      },
+      "data_status": "complete"
+    },
+    "AR-8000": {
+      "name": "AR-8000 Floor Spring — 120 kg",
+      "load_capacity_kg": 120,
+      "features": [
+        "Load capacity up to 120 kg",
+        "Door width 1000–1100 mm",
+        "Double-spring mechanism",
+        "Epoxy-coated body"
+      ],
+      "specs": {
+        "Door width": "1000–1100 mm",
+        "Mechanism": "Double spring",
+        "Supplied as": "Spring only"
+      },
+      "data_status": "complete"
+    },
+    "AR-9000": {
+      "name": "AR-9000 Floor Spring — 150 kg",
+      "load_capacity_kg": 150,
+      "features": [
+        "Heavy-duty load capacity up to 150 kg",
+        "Door width 1000–1100 mm",
+        "Double super-spring mechanism, German technology",
+        "SS 304 cover plate"
+      ],
+      "specs": {
+        "Door width": "1000–1100 mm",
+        "Mechanism": "Double super spring (German technology)",
+        "Supplied as": "Spring with SS 304 cover plate"
+      },
+      "data_status": "complete"
+    },
+    "ARHP-1000": {
+      "name": "ARHP-1000 SS 304 Hydraulic Patch — 120 kg",
+      "load_capacity_kg": 120,
+      "features": [
+        "SS 304 hydraulic patch — no floor cut-out needed",
+        "Load capacity 80–120 kg",
+        "Easy installation with base seat",
+        "Adjustable closing"
+      ],
+      "specs": {
+        "Type": "Hydraulic patch (surface mounted)",
+        "Mechanism": "Hydraulic, adjustable",
+        "Supplied as": "Machine only"
+      },
+      "data_status": "complete"
+    },
+    "ARDL-096": {
+      "_keep_red": true
     }
   },
   "extra_products": [
@@ -299,6 +432,12 @@
       0,
       0.62,
       0.4
+    ],
+    "ARDL-096": [
+      0.42,
+      0,
+      1,
+      1
     ]
   }
 }

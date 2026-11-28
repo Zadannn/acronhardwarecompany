@@ -21,7 +21,8 @@ npm run build          # validates data, then builds the site
 | `npm run build:catalogs` | Typst: 4 catalogs + 213 technical data sheets (needs the `typst` CLI) |
 | `npm run data:build` | Regenerate products from the raw catalog PDFs (`reference_assets/`, not in git) |
 | `npm run images:render` | 3D renders of railing profiles from their die sections (headless Chromium + three.js) |
-| `python3 -I scripts/clean-images.py` | Optional: rembg cut-out of product photos onto white |
+| `npm run images:enhance` | AI upscale (EDSR) + studio cut-out of catalog photos (see script header for model download) |
+| `python3 -I scripts/clean-images.py` | Optional: rembg cut-out for new supplier photos dropped in a folder |
 
 ## Requirements
 - Node.js 20+
