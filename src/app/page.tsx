@@ -26,7 +26,7 @@ const APPLICATIONS = [
 
 const TRUST = [
   { icon: ShieldCheck, k: "SS 304", v: "Stainless steel fittings — hinges, patches, spiders, spigots" },
-  { icon: Layers, k: "6063-T6", v: "Aluminium extrusions for slim and railing profiles" },
+  { icon: Layers, k: "16×45", v: "Ultra-slim aluminium profile series, plus 25×45 frames" },
   { icon: Ruler, k: "8–15 mm", v: "Toughened glass compatibility across the range" },
   { icon: Gauge, k: "150 kg", v: "Door loads on floor springs, pivots and slim systems" },
   { icon: Palette, k: "4 finishes", v: "Black, Bright Gold, Rose Gold & Champagne brush" },

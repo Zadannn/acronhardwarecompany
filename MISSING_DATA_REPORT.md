@@ -14,7 +14,7 @@ Priority: 🔴 blocks launch quality · 🟠 degrades UX or catalog · 🟢 nice
 ## B. Specifications
 | # | Range | Gap |
 |---|---|---|
-| 🔴 6 | Slim profiles (all) | **No SKU codes**, no profile dimensions beyond 16×45 / 25×45, no wall thickness or alloy (the brief says 6063-T6, which the catalog never states) |
+| 🔴 6 | Slim profiles (all) | **No SKU codes**, no profile dimensions beyond 16×45 / 25×45, no wall thickness or alloy grade stated (6063-T6 claim removed from the site at the owner's request) |
 | ⏸ 7 | Slim price tables (deferred by owner) (pp. 21–23) | The tables are low-contrast images and OCR is unreadable. Only system totals came through (1+1: 3750, 2+1: 8750, 3+1: 16250, 4+1: 21250, 2+2 synchro: 16250, plus a possible fifth value). **Please send an Excel or text price list** |
 | 🔴 8 | Spider fittings, patch fittings, routels, fin brackets (2022 pp. 6, 14–16) | No SKU codes printed and no material, finish or price on several items |
 | 🟠 9 | Glass hardware (most) | `load_capacity_kg` exists only for floor springs, rollers and the automatic door. `glass_thickness_mm` exists only for hinges, seals and slim systems |
