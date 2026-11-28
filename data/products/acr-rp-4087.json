@@ -1,0 +1,40 @@
+{
+  "sku_code": "ACR-RP-4087",
+  "slug": "acr-rp-4087-top-rail-profile-sec-4087",
+  "name": "Top Rail Profile – Sec. 4087",
+  "category": "railing-profiles",
+  "sub_category": "top-rails",
+  "finishes": [
+    "mill-finish"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": "25.00, 30.10, 5.40",
+  "images": [
+    "/products/acr-rp-4087/render.webp",
+    "/products/acr-rp-4087/drawing.webp"
+  ],
+  "technical_drawing": "/products/acr-rp-4087/drawing.webp",
+  "image_source": "3d-render",
+  "features": [],
+  "specs": {
+    "Section No.": "4087",
+    "Weight / 12 ft": "3.450–3.650 kg",
+    "Weight / m (avg)": "0.971 kg",
+    "Standard length": "12 ft (3.66 m)"
+  },
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": {
+    "min": 3.45,
+    "max": 3.65
+  },
+  "die_section_no": "4087",
+  "section_outline": "/products/acr-rp-4087/section.svg",
+  "price_inr": null,
+  "price_unit": "length",
+  "show_price": false,
+  "source_ref": "railing-acron#p1",
+  "data_status": "partial"
+}

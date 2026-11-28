@@ -1,0 +1,33 @@
+{
+  "sku_code": "AR-75",
+  "slug": "ar-75-floor-spring-ar-75-spring-only",
+  "name": "Floor Spring AR-75 (Spring Only)",
+  "category": "glass-hardware",
+  "sub_category": "floor-springs",
+  "finishes": [
+    "epoxy-coated"
+  ],
+  "material_grade": null,
+  "glass_thickness_mm": null,
+  "load_capacity_kg": 90,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-75/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Door Width: 700 —- 900mm",
+    "Single Spring Mechanism",
+    "Epoxy Coated"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 2375.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p4",
+  "data_status": "partial"
+}

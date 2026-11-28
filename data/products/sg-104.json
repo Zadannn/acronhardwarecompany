@@ -1,0 +1,32 @@
+{
+  "sku_code": "SG-104",
+  "slug": "sg-104-square-spigot-9-floor-to-glass-holder",
+  "name": "Square Spigot 9\" – Floor to Glass Holder",
+  "category": "railing-profiles",
+  "sub_category": "railing-accessories",
+  "finishes": [
+    "ss-satin"
+  ],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": {
+    "min": 10,
+    "max": 12
+  },
+  "load_capacity_kg": null,
+  "dimensions_mm": "9\" (225 mm) square",
+  "images": [
+    "/products/sg-104/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 2400.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p18",
+  "data_status": "partial"
+}

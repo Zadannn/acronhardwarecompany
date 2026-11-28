@@ -1,0 +1,61 @@
+{
+  "sku_code": "AR-8000-CP",
+  "slug": "ar-8000-cp-floor-spring-combo-pack-ar-8000",
+  "name": "Floor Spring Combo Pack AR-8000",
+  "category": "glass-hardware",
+  "sub_category": "floor-springs",
+  "finishes": [
+    "epoxy-coated",
+    "gold",
+    "rose-gold",
+    "black-matt"
+  ],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": 120,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-8000-cp/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Weight Capacity 120 kgs",
+    "Door Width: 1000 —- 1100mm",
+    "Double Spring Mechanism",
+    "Epoxy Coated",
+    "Patch (304)",
+    "Lock Patch (304)",
+    "Pivot (304)"
+  ],
+  "specs": {},
+  "variants": [
+    {
+      "label": "Epoxy Coated",
+      "finish": "epoxy-coated",
+      "price_inr": 8200
+    },
+    {
+      "label": "Gold",
+      "finish": "gold",
+      "price_inr": 11550
+    },
+    {
+      "label": "Rose Gold",
+      "finish": "rose-gold",
+      "price_inr": 11550
+    },
+    {
+      "label": "Black",
+      "finish": "black-matt",
+      "price_inr": 10700
+    }
+  ],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 8200.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p2",
+  "data_status": "complete"
+}

@@ -1,0 +1,40 @@
+{
+  "sku_code": "ACR-RP-4681",
+  "slug": "acr-rp-4681-base-shoe-profile-sec-4681",
+  "name": "Base Shoe Profile – Sec. 4681",
+  "category": "railing-profiles",
+  "sub_category": "base-shoes",
+  "finishes": [
+    "mill-finish"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": "29.70, 7.90, 129.20, 8.70, 9.90, 95.70",
+  "images": [
+    "/products/acr-rp-4681/render.webp",
+    "/products/acr-rp-4681/drawing.webp"
+  ],
+  "technical_drawing": "/products/acr-rp-4681/drawing.webp",
+  "image_source": "3d-render",
+  "features": [],
+  "specs": {
+    "Section No.": "4681",
+    "Weight / 12 ft": "25.300–25.500 kg",
+    "Weight / m (avg)": "6.944 kg",
+    "Standard length": "12 ft (3.66 m)"
+  },
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": {
+    "min": 25.3,
+    "max": 25.5
+  },
+  "die_section_no": "4681",
+  "section_outline": "/products/acr-rp-4681/section.svg",
+  "price_inr": null,
+  "price_unit": "length",
+  "show_price": false,
+  "source_ref": "railing-acron#p6",
+  "data_status": "partial"
+}

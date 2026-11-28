@@ -1,0 +1,27 @@
+{
+  "sku_code": "AR-SCH-2",
+  "slug": "ar-sch-2-glass-to-track-clamp",
+  "name": "Glass to Track Clamp",
+  "category": "glass-hardware",
+  "sub_category": "sliding-tracks",
+  "finishes": [],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-sch-2/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 650.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p17",
+  "data_status": "partial"
+}

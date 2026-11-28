@@ -1,0 +1,31 @@
+{
+  "sku_code": "ARPF-040",
+  "slug": "arpf-040-over-panel-side-panel-connecting-patch-big-l",
+  "name": "Over Panel / Side Panel Connecting Patch – Big L",
+  "category": "glass-hardware",
+  "sub_category": "patch-fittings",
+  "finishes": [],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/arpf-040/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Over Panel Side Panel",
+    "Connecting Patch",
+    "With SS 304 Cover Plate Heavy Duty"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 1165.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p6",
+  "data_status": "partial"
+}

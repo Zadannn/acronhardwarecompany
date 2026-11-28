@@ -1,0 +1,46 @@
+{
+  "sku_code": "ACR-SP-PIV",
+  "slug": "acr-sp-piv-pivot-door-system",
+  "name": "Pivot Door System",
+  "category": "slim-profiles",
+  "sub_category": "swing-door-systems",
+  "finishes": [
+    "black-matt",
+    "bright-gold-brush",
+    "champagne-brush",
+    "rose-gold-brush"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": {
+    "min": 10,
+    "max": 10
+  },
+  "load_capacity_kg": 150,
+  "dimensions_mm": "16×45 / 25×45 profile series",
+  "images": [
+    "/products/acr-sp-piv/main.webp"
+  ],
+  "technical_drawing": "/products/acr-sp-piv/drawing.webp",
+  "image_source": "catalog-crop",
+  "features": [
+    "Door wt. up to 150 kg",
+    "Push & Pull System",
+    "Glass Thickness 12mm"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [
+    "25×45 Door Jamb",
+    "16×45 Horizontal",
+    "25×45 Vertical",
+    "16×45 Vertical",
+    "Biometric Lock",
+    "Top Pivot"
+  ],
+  "weight_kg_per_12ft": null,
+  "price_inr": null,
+  "price_unit": "set",
+  "show_price": false,
+  "source_ref": "acron-slim-2026#p6",
+  "data_status": "partial"
+}

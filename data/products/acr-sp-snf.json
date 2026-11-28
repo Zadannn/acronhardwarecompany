@@ -1,0 +1,48 @@
+{
+  "sku_code": "ACR-SP-SNF",
+  "slug": "acr-sp-snf-slide-n-fold-system",
+  "name": "Slide-N-Fold System",
+  "category": "slim-profiles",
+  "sub_category": "folding-systems",
+  "finishes": [
+    "black-matt",
+    "bright-gold-brush",
+    "champagne-brush",
+    "rose-gold-brush"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": {
+    "min": 10,
+    "max": 10
+  },
+  "load_capacity_kg": 80,
+  "dimensions_mm": "16×45 / 25×45 profile series",
+  "images": [
+    "/products/acr-sp-snf/main.webp"
+  ],
+  "technical_drawing": "/products/acr-sp-snf/drawing.webp",
+  "image_source": "catalog-crop",
+  "features": [
+    "Push & Fold System",
+    "Door wt. up to 80 kg",
+    "Glass Thickness 10mm"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [
+    "16×45 Vertical",
+    "16×45 Horizontal",
+    "Sliding Track",
+    "Cover",
+    "Roller",
+    "Butterfly Hinge",
+    "Sliding Handle",
+    "Sliding Lock"
+  ],
+  "weight_kg_per_12ft": null,
+  "price_inr": null,
+  "price_unit": "set",
+  "show_price": false,
+  "source_ref": "acron-slim-2026#p8",
+  "data_status": "partial"
+}

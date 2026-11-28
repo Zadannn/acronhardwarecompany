@@ -1,0 +1,45 @@
+{
+  "categories": [
+    {
+      "id": "glass-hardware",
+      "label": "Glass Hardware",
+      "blurb": "SS 304 hinges, patch fittings, floor springs, locks, handles, connectors and spider systems for 8–15 mm toughened glass.",
+      "sub_categories": [
+        { "id": "floor-springs", "label": "Floor Springs & Pivots" },
+        { "id": "shower-hinges", "label": "Shower Hinges" },
+        { "id": "patch-fittings", "label": "Patch Fittings" },
+        { "id": "sliding-systems", "label": "Sliding Systems" },
+        { "id": "glass-door-locks", "label": "Glass Door Locks" },
+        { "id": "glass-connectors", "label": "Glass Connectors & Clamps" },
+        { "id": "shower-accessories", "label": "Shower Accessories & Seals" },
+        { "id": "door-handles", "label": "Glass Door Handles" },
+        { "id": "spider-fittings", "label": "Spider Fittings & Routels" },
+        { "id": "sliding-tracks", "label": "Sliding Tracks" },
+        { "id": "automatic-doors", "label": "Automatic Door Systems" }
+      ]
+    },
+    {
+      "id": "slim-profiles",
+      "label": "Slim Aluminium Profiles",
+      "blurb": "Ultra-slim 16×45 and 25×45 aluminium profile systems for swing, sliding, folding and shower partitions.",
+      "sub_categories": [
+        { "id": "swing-door-systems", "label": "Swing Door Systems" },
+        { "id": "sliding-systems", "label": "Sliding Systems" },
+        { "id": "folding-systems", "label": "Folding Systems" },
+        { "id": "shower-enclosures", "label": "Shower Enclosures" },
+        { "id": "ghost-fitting", "label": "Ghost Fitting" },
+        { "id": "profile-components", "label": "Profile Components" }
+      ]
+    },
+    {
+      "id": "railing-profiles",
+      "label": "Glass Railing Profiles",
+      "blurb": "Extruded aluminium top rails and base shoes for frameless glass balustrades, plus SS spigots and connectors.",
+      "sub_categories": [
+        { "id": "top-rails", "label": "Top Rails / Handrails" },
+        { "id": "base-shoes", "label": "Base Shoes / Bottom Channels" },
+        { "id": "railing-accessories", "label": "Spigots & Railing Accessories" }
+      ]
+    }
+  ]
+}

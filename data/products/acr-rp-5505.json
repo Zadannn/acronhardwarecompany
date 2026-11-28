@@ -1,0 +1,40 @@
+{
+  "sku_code": "ACR-RP-5505",
+  "slug": "acr-rp-5505-base-shoe-profile-sec-5505",
+  "name": "Base Shoe Profile – Sec. 5505",
+  "category": "railing-profiles",
+  "sub_category": "base-shoes",
+  "finishes": [
+    "mill-finish"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": "27.03, 2.02, 115.34, 27.05, 55.11",
+  "images": [
+    "/products/acr-rp-5505/render.webp",
+    "/products/acr-rp-5505/drawing.webp"
+  ],
+  "technical_drawing": "/products/acr-rp-5505/drawing.webp",
+  "image_source": "3d-render",
+  "features": [],
+  "specs": {
+    "Section No.": "5505",
+    "Weight / 12 ft": "15.296–15.715 kg",
+    "Weight / m (avg)": "4.239 kg",
+    "Standard length": "12 ft (3.66 m)"
+  },
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": {
+    "min": 15.296,
+    "max": 15.715
+  },
+  "die_section_no": "5505",
+  "section_outline": "/products/acr-rp-5505/section.svg",
+  "price_inr": null,
+  "price_unit": "length",
+  "show_price": false,
+  "source_ref": "railing-acron#p7",
+  "data_status": "partial"
+}

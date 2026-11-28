@@ -1,0 +1,44 @@
+{
+  "sku_code": "SG-102",
+  "slug": "sg-102-round-spigot-9-floor-to-glass-holder",
+  "name": "Round Spigot 9\" – Floor to Glass Holder",
+  "category": "railing-profiles",
+  "sub_category": "railing-accessories",
+  "finishes": [
+    "ss-satin",
+    "ss-polish"
+  ],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": {
+    "min": 10,
+    "max": 12
+  },
+  "load_capacity_kg": null,
+  "dimensions_mm": "9\" (225 mm) round",
+  "images": [
+    "/products/sg-102/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {},
+  "variants": [
+    {
+      "label": "Satin",
+      "finish": "ss-satin",
+      "price_inr": 3000.0
+    },
+    {
+      "label": "Polish",
+      "finish": "ss-polish",
+      "price_inr": 3150.0
+    }
+  ],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 3000.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p18",
+  "data_status": "partial"
+}

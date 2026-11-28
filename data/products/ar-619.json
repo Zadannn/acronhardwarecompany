@@ -1,0 +1,32 @@
+{
+  "sku_code": "AR-619",
+  "slug": "ar-619-wall-to-glass-180",
+  "name": "Wall to Glass 180°",
+  "category": "glass-hardware",
+  "sub_category": "glass-connectors",
+  "finishes": [
+    "ss-satin"
+  ],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-619/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Glass Connector with SS 304",
+    "Plate 4mm Thickness"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 440.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p11",
+  "data_status": "complete"
+}

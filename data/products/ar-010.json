@@ -1,0 +1,32 @@
+{
+  "sku_code": "AR-010",
+  "slug": "ar-010-tee-pipe-connector-brass-19-mm",
+  "name": "Tee Pipe Connector (Brass, Ø19 mm)",
+  "category": "glass-hardware",
+  "sub_category": "shower-accessories",
+  "finishes": [
+    "mirror-brass"
+  ],
+  "material_grade": "Brass",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-010/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Metal: Brass",
+    "Mirror Finish"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 488.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p12",
+  "data_status": "complete"
+}

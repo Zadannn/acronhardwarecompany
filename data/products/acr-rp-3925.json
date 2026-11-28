@@ -1,0 +1,40 @@
+{
+  "sku_code": "ACR-RP-3925",
+  "slug": "acr-rp-3925-top-rail-profile-sec-3925",
+  "name": "Top Rail Profile – Sec. 3925",
+  "category": "railing-profiles",
+  "sub_category": "top-rails",
+  "finishes": [
+    "mill-finish"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": "1.60, 35.00, 26.90, 60.00",
+  "images": [
+    "/products/acr-rp-3925/render.webp",
+    "/products/acr-rp-3925/drawing.webp"
+  ],
+  "technical_drawing": "/products/acr-rp-3925/drawing.webp",
+  "image_source": "3d-render",
+  "features": [],
+  "specs": {
+    "Section No.": "3925",
+    "Weight / 12 ft": "4.200–4.500 kg",
+    "Weight / m (avg)": "1.189 kg",
+    "Standard length": "12 ft (3.66 m)"
+  },
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": {
+    "min": 4.2,
+    "max": 4.5
+  },
+  "die_section_no": "3925",
+  "section_outline": "/products/acr-rp-3925/section.svg",
+  "price_inr": null,
+  "price_unit": "length",
+  "show_price": false,
+  "source_ref": "railing-acron#p1",
+  "data_status": "partial"
+}

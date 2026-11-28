@@ -1,0 +1,41 @@
+{
+  "sku_code": "SG-109",
+  "slug": "sg-109-handrail-stud-with-plate",
+  "name": "Handrail Stud (With Plate)",
+  "category": "railing-profiles",
+  "sub_category": "railing-accessories",
+  "finishes": [
+    "ss-satin",
+    "ss-polish"
+  ],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": "45 × 45",
+  "images": [
+    "/products/sg-109/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {},
+  "variants": [
+    {
+      "label": "Satin",
+      "finish": "ss-satin",
+      "price_inr": 800.0
+    },
+    {
+      "label": "Polish",
+      "finish": "ss-polish",
+      "price_inr": 900.0
+    }
+  ],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 800.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p18",
+  "data_status": "partial"
+}

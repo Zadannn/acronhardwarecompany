@@ -1,0 +1,125 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains);
+  --font-heading: var(--font-manrope);
+  --color-surface: var(--surface);
+  --color-graphite: var(--graphite);
+  --color-whatsapp: var(--whatsapp);
+  --color-primary-hover: var(--primary-hover);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  /* Acron design tokens — see DESIGN_TOKENS.md (approved). Single light theme. */
+  --background: #ffffff;
+  --foreground: #0e1116;
+  --card: #ffffff;
+  --card-foreground: #0e1116;
+  --popover: #ffffff;
+  --popover-foreground: #0e1116;
+  --primary: #d4141c; /* Acron red, 4.9:1 on white */
+  --primary-hover: #b00f16;
+  --primary-foreground: #ffffff;
+  --secondary: #f6f7f8;
+  --secondary-foreground: #0e1116;
+  --muted: #f6f7f8;
+  --muted-foreground: #5b6470;
+  --accent: #f6f7f8;
+  --accent-foreground: #0e1116;
+  --destructive: #b42318;
+  --border: #e3e5e8;
+  --input: #e3e5e8;
+  --ring: #d4141c;
+  --surface: #f6f7f8;
+  --graphite: #1c2128;
+  --whatsapp: #1fa855;
+  --metal-from: #b8bec6;
+  --metal-to: #8e959e;
+  --chart-1: #d4141c;
+  --chart-2: #1c2128;
+  --chart-3: #8e959e;
+  --chart-4: #cdb894;
+  --chart-5: #5b6470;
+  --radius: 0.25rem;
+  --sidebar: #f6f7f8;
+  --sidebar-foreground: #0e1116;
+  --sidebar-primary: #d4141c;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #eef0f2;
+  --sidebar-accent-foreground: #0e1116;
+  --sidebar-border: #e3e5e8;
+  --sidebar-ring: #d4141c;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
+@layer base {
+  h1, h2, h3, h4 {
+    @apply font-heading tracking-tight text-foreground;
+  }
+}
+
+@layer components {
+  /* 2px red rule left of section eyebrows (from the Acron catalog header bar) */
+  .eyebrow {
+    @apply border-l-2 border-primary pl-2 font-sans text-xs font-semibold uppercase tracking-[0.12em] text-muted-foreground;
+  }
+  .spec-value {
+    @apply font-mono text-sm tabular-nums;
+  }
+  .metal-rule {
+    background: linear-gradient(90deg, var(--metal-from), var(--metal-to));
+    height: 1px;
+  }
+}

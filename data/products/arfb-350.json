@@ -1,0 +1,36 @@
+{
+  "sku_code": "ARFB-350",
+  "slug": "arfb-350-fin-bracket-350mm",
+  "name": "Fin Bracket 350mm",
+  "category": "glass-hardware",
+  "sub_category": "spider-fittings",
+  "finishes": [],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": {
+    "min": 12,
+    "max": 15
+  },
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/arfb-350/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Stainless Steel Grade 304",
+    "Flat base for better holding with door/ceiling",
+    "Capsule holes for flexibility in fixing",
+    "Three point hold for Fin glass",
+    "Suitable for 12~15mm glass _ Finish : SSS"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 8000.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p16",
+  "data_status": "complete"
+}

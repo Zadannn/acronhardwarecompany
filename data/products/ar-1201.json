@@ -1,0 +1,43 @@
+{
+  "sku_code": "AR-1201",
+  "slug": "ar-1201-fixed-floor-mounting-connector",
+  "name": "Fixed Floor Mounting Connector",
+  "category": "glass-hardware",
+  "sub_category": "glass-connectors",
+  "finishes": [
+    "ss-polish",
+    "ss-satin"
+  ],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-1201/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "SS 304 Thickness 3mm"
+  ],
+  "specs": {},
+  "variants": [
+    {
+      "label": "Satin",
+      "finish": "ss-satin",
+      "price_inr": 125.0
+    },
+    {
+      "label": "Polish",
+      "finish": "ss-polish",
+      "price_inr": 155.0
+    }
+  ],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 125.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p10",
+  "data_status": "complete"
+}

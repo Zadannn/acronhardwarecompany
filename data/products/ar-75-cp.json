@@ -1,0 +1,36 @@
+{
+  "sku_code": "AR-75-CP",
+  "slug": "ar-75-cp-floor-spring-combo-pack-ar-75",
+  "name": "Floor Spring Combo Pack AR-75",
+  "category": "glass-hardware",
+  "sub_category": "floor-springs",
+  "finishes": [
+    "epoxy-coated"
+  ],
+  "material_grade": null,
+  "glass_thickness_mm": null,
+  "load_capacity_kg": 80,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-75-cp/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Weight Capacity 60 to 80 kgs",
+    "Door Width: 700 —- 900mm",
+    "Single Spring Mechanism",
+    "Epoxy Coated",
+    "Lock Patch",
+    "Pivot"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 6125.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p2",
+  "data_status": "partial"
+}

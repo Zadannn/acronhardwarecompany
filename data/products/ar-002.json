@@ -1,0 +1,48 @@
+{
+  "sku_code": "AR-002",
+  "slug": "ar-002-glass-to-glass-135-hinge",
+  "name": "Glass to Glass 135° Hinge",
+  "category": "glass-hardware",
+  "sub_category": "shower-hinges",
+  "finishes": [
+    "ss-polish",
+    "ss-satin"
+  ],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": {
+    "min": 8,
+    "max": 10
+  },
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-002/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Hinge Thickness 5mm",
+    "Material: Stainless Steel 304",
+    "Glass Thickness 8 to 10 mm"
+  ],
+  "specs": {},
+  "variants": [
+    {
+      "label": "Satin",
+      "finish": "ss-satin",
+      "price_inr": 2125.0
+    },
+    {
+      "label": "Polish",
+      "finish": "ss-polish",
+      "price_inr": 2375.0
+    }
+  ],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 2125.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p5",
+  "data_status": "complete"
+}

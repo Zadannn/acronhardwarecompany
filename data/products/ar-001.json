@@ -1,0 +1,37 @@
+{
+  "sku_code": "AR-001",
+  "slug": "ar-001-wall-to-glass-90-hinge-one-side-plate",
+  "name": "Wall to Glass 90° Hinge, One Side Plate",
+  "category": "glass-hardware",
+  "sub_category": "shower-hinges",
+  "finishes": [
+    "ss-satin"
+  ],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": {
+    "min": 8,
+    "max": 10
+  },
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-001/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Hinge Thickness 5mm",
+    "Secure Handling With Glass",
+    "Material: Stainless Steel 304",
+    "Glass Thickness 8 to 10 mm"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": null,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p5",
+  "data_status": "complete"
+}

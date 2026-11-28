@@ -1,0 +1,40 @@
+{
+  "sku_code": "ACR-RP-5178",
+  "slug": "acr-rp-5178-top-rail-profile-sec-5178",
+  "name": "Top Rail Profile – Sec. 5178",
+  "category": "railing-profiles",
+  "sub_category": "top-rails",
+  "finishes": [
+    "mill-finish"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": "54.40, 2.00, 57.00",
+  "images": [
+    "/products/acr-rp-5178/render.webp",
+    "/products/acr-rp-5178/drawing.webp"
+  ],
+  "technical_drawing": "/products/acr-rp-5178/drawing.webp",
+  "image_source": "3d-render",
+  "features": [],
+  "specs": {
+    "Section No.": "5178",
+    "Weight / 12 ft": "5.270–5.520 kg",
+    "Weight / m (avg)": "1.475 kg",
+    "Standard length": "12 ft (3.66 m)"
+  },
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": {
+    "min": 5.27,
+    "max": 5.52
+  },
+  "die_section_no": "5178",
+  "section_outline": "/products/acr-rp-5178/section.svg",
+  "price_inr": null,
+  "price_unit": "length",
+  "show_price": false,
+  "source_ref": "railing-acron#p2",
+  "data_status": "partial"
+}

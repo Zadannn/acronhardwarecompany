@@ -1,0 +1,48 @@
+{
+  "sku_code": "ACR-SP-MW-3",
+  "slug": "acr-sp-mw-3-moving-wall-system-3-0",
+  "name": "Moving Wall System 3+0",
+  "category": "slim-profiles",
+  "sub_category": "sliding-systems",
+  "finishes": [
+    "black-matt",
+    "bright-gold-brush",
+    "champagne-brush",
+    "rose-gold-brush"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": {
+    "min": 10,
+    "max": 10
+  },
+  "load_capacity_kg": 100,
+  "dimensions_mm": "16×45 / 25×45 profile series",
+  "images": [
+    "/products/acr-sp-mw-3/main.webp"
+  ],
+  "technical_drawing": "/products/acr-sp-mw-3/drawing.webp",
+  "image_source": "catalog-crop",
+  "features": [
+    "Dual Slide Opening",
+    "Double Soft Close System",
+    "Door wt. up to 100 kg",
+    "Glass Thickness 10mm"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [
+    "16×45 Vertical",
+    "16×45 Horizontal",
+    "Cover",
+    "Roller",
+    "Connector",
+    "Sliding Handle",
+    "Sliding Lock"
+  ],
+  "weight_kg_per_12ft": null,
+  "price_inr": null,
+  "price_unit": "set",
+  "show_price": false,
+  "source_ref": "acron-slim-2026#p15",
+  "data_status": "partial"
+}

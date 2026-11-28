@@ -1,0 +1,32 @@
+{
+  "sku_code": "ARSF-004",
+  "slug": "arsf-004-one-way-spider-for-fin-glass",
+  "name": "One Way Spider for fin Glass",
+  "category": "glass-hardware",
+  "sub_category": "spider-fittings",
+  "finishes": [],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/arsf-004/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Teflon washers for glass safety",
+    "Installed with Routels",
+    "High Quality Material",
+    "Finish : SS 304"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 2000.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p14",
+  "data_status": "complete"
+}

@@ -1,0 +1,33 @@
+{
+  "sku_code": "ACR-SP-P1645-V",
+  "slug": "acr-sp-p1645-v-16-45-vertical-profile",
+  "name": "16×45 Vertical Profile",
+  "category": "slim-profiles",
+  "sub_category": "profile-components",
+  "finishes": [
+    "black-matt",
+    "bright-gold-brush",
+    "rose-gold-brush",
+    "champagne-brush"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": {
+    "min": 10,
+    "max": 10
+  },
+  "load_capacity_kg": null,
+  "dimensions_mm": "16 × 45",
+  "images": [],
+  "technical_drawing": null,
+  "image_source": null,
+  "features": [],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": null,
+  "price_unit": "length",
+  "show_price": false,
+  "source_ref": "acron-slim-2026#p5",
+  "data_status": "partial"
+}

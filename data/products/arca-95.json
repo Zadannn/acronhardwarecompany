@@ -1,0 +1,31 @@
+{
+  "sku_code": "ARCA-95",
+  "slug": "arca-95-spider-connector-assembly-ss-304-ms-weld-base",
+  "name": "Spider Connector Assembly (SS 304 / MS Weld Base)",
+  "category": "glass-hardware",
+  "sub_category": "spider-fittings",
+  "finishes": [],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/arca-95/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Bottom Part MS (For Welding Compatibility",
+    "with MS Structure",
+    "Finish : SSS"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 850.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p15",
+  "data_status": "complete"
+}

@@ -1,0 +1,31 @@
+{
+  "sku_code": "ARPF-585",
+  "slug": "arpf-585-quadrant-connector-with-fin",
+  "name": "Quadrant Connector with fin",
+  "category": "glass-hardware",
+  "sub_category": "patch-fittings",
+  "finishes": [],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/arpf-585/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Ensures that cover is secure in",
+    "its place",
+    "With SS 304 Cover Plate Heavy Duty"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 2675.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p6",
+  "data_status": "complete"
+}

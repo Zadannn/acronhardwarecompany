@@ -1,0 +1,47 @@
+{
+  "sku_code": "ACR-SP-HNG",
+  "slug": "acr-sp-hng-hinge-door-system",
+  "name": "Hinge Door System",
+  "category": "slim-profiles",
+  "sub_category": "swing-door-systems",
+  "finishes": [
+    "black-matt",
+    "bright-gold-brush",
+    "champagne-brush",
+    "rose-gold-brush"
+  ],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": {
+    "min": 10,
+    "max": 10
+  },
+  "load_capacity_kg": 80,
+  "dimensions_mm": "16×45 / 25×45 profile series",
+  "images": [
+    "/products/acr-sp-hng/main.webp"
+  ],
+  "technical_drawing": "/products/acr-sp-hng/drawing.webp",
+  "image_source": "catalog-crop",
+  "features": [
+    "Push or Pull System",
+    "Door wt. up to 80 kg",
+    "Glass Thickness 10mm",
+    "Biometric Lock Possible"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [
+    "25×45 Door Jamb",
+    "16×45 Horizontal",
+    "25×45 Vertical",
+    "25×45 Divider",
+    "Mortise Lock",
+    "Hinge"
+  ],
+  "weight_kg_per_12ft": null,
+  "price_inr": null,
+  "price_unit": "set",
+  "show_price": false,
+  "source_ref": "acron-slim-2026#p5",
+  "data_status": "partial"
+}

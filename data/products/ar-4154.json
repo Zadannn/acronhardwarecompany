@@ -1,0 +1,29 @@
+{
+  "sku_code": "AR-4154",
+  "slug": "ar-4154-glass-door-handle-with-lock-1125-mm-c-c",
+  "name": "Glass Door Handle with Lock – 1125 mm C/C",
+  "category": "glass-hardware",
+  "sub_category": "door-handles",
+  "finishes": [
+    "ss-satin"
+  ],
+  "material_grade": null,
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-4154/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 17250.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p13",
+  "data_status": "partial"
+}

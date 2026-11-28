@@ -1,0 +1,32 @@
+{
+  "sku_code": "ARPS-223",
+  "slug": "arps-223-three-way-spider-without-fin",
+  "name": "Three Way Spider without fin",
+  "category": "glass-hardware",
+  "sub_category": "spider-fittings",
+  "finishes": [],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/arps-223/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Teflon washers for glass safety",
+    "Installed with Routels",
+    "220mm Arm",
+    "Finish"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 3800.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p15",
+  "data_status": "complete"
+}

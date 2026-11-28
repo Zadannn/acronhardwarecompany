@@ -1,0 +1,29 @@
+{
+  "sku_code": "ARSR-002",
+  "slug": "arsr-002-sliding-door-roller-set-ss-304",
+  "name": "Sliding Door Roller Set (SS 304)",
+  "category": "glass-hardware",
+  "sub_category": "sliding-systems",
+  "finishes": [],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/arsr-002/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "304#SUS"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 8200.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p7",
+  "data_status": "complete"
+}

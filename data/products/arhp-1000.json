@@ -1,0 +1,33 @@
+{
+  "sku_code": "ARHP-1000",
+  "slug": "arhp-1000-ss-304-hydraulic-patch-machine-only",
+  "name": "SS 304 Hydraulic Patch (Machine Only)",
+  "category": "glass-hardware",
+  "sub_category": "floor-springs",
+  "finishes": [],
+  "material_grade": "SS 304",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": 120,
+  "dimensions_mm": null,
+  "images": [
+    "/products/arhp-1000/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Weight Capacity 80 to 120 kgs",
+    "No need to have the pre-set on",
+    "the floor",
+    "Easy Installation with base seat",
+    "adjustable"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 8750.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p4",
+  "data_status": "complete"
+}

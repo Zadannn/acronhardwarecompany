@@ -1,0 +1,27 @@
+{
+  "sku_code": "ARAP-503",
+  "slug": "arap-503-top-bottom-arm-pivot-mild-steel",
+  "name": "Top / Bottom Arm Pivot (Mild Steel)",
+  "category": "glass-hardware",
+  "sub_category": "floor-springs",
+  "finishes": [],
+  "material_grade": "Mild Steel",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/arap-503/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 375.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p4",
+  "data_status": "partial"
+}

@@ -1,0 +1,27 @@
+{
+  "sku_code": "AR-44T-3",
+  "slug": "ar-44t-3-aluminium-sliding-track-double-door-glass",
+  "name": "Aluminium Sliding Track – Double Door Glass",
+  "category": "glass-hardware",
+  "sub_category": "sliding-tracks",
+  "finishes": [],
+  "material_grade": "Aluminium",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-44t-3/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 625.0,
+  "price_unit": "ft",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p17",
+  "data_status": "partial"
+}

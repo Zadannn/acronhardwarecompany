@@ -1,0 +1,34 @@
+{
+  "sku_code": "AR-07",
+  "slug": "ar-07-reinforcing-bar-brass-19-mm",
+  "name": "Reinforcing Bar (Brass, Ø19 mm)",
+  "category": "glass-hardware",
+  "sub_category": "shower-accessories",
+  "finishes": [
+    "mirror-brass"
+  ],
+  "material_grade": "Brass",
+  "glass_thickness_mm": null,
+  "load_capacity_kg": null,
+  "dimensions_mm": null,
+  "images": [
+    "/products/ar-07/main.webp"
+  ],
+  "technical_drawing": null,
+  "image_source": "catalog-crop",
+  "features": [
+    "Bar Dia 19mm",
+    "Metal",
+    "Brass",
+    "Mirror Finish"
+  ],
+  "specs": {},
+  "variants": [],
+  "system_components": [],
+  "weight_kg_per_12ft": null,
+  "price_inr": 270.0,
+  "price_unit": "pc",
+  "show_price": false,
+  "source_ref": "acron-catalog-2022#p12",
+  "data_status": "complete"
+}
