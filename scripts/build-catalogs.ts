@@ -82,6 +82,12 @@ async function card(p: Product) {
   return { sku: p.sku_code, name: p.name, image: await jpg(p.images[0], 700), finishes: p.finishes, specs: specs(p) };
 }
 
+const OPENERS: Record<string, string> = {
+  "glass-hardware": "/products/acr-sp-shw-1h1f/main.webp",
+  "slim-profiles": "/products/acr-sp-sld-3s1f/main.webp",
+  "railing-profiles": "/products/acr-sp-dbl/main.webp",
+};
+
 async function catalogData(cats: string[], title: string, subtitle: string, cover: string) {
   const sections = [];
   for (const c of tax.categories.filter((c) => cats.includes(c.id))) {
@@ -90,7 +96,7 @@ async function catalogData(cats: string[], title: string, subtitle: string, cove
       const list = products.filter((p) => p.category === c.id && p.sub_category === s.id);
       if (list.length) subs.push({ label: s.label, products: await Promise.all(list.map(card)) });
     }
-    sections.push({ label: c.label, blurb: c.blurb, count: subs.reduce((n, s) => n + s.products.length, 0), subs });
+    sections.push({ label: c.label, blurb: c.blurb, image: await jpg(OPENERS[c.id], 1800), count: subs.reduce((n, s) => n + s.products.length, 0), subs });
   }
   const count = sections.reduce((n, s) => n + s.count, 0);
   return { meta: meta(title, subtitle, count, await jpg(cover, 1600)), finishes, finish_list: finishList, sections };

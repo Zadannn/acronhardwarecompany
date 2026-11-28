@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { ProductBrowser } from "@/components/product-browser";
+import { CATEGORY_IMAGE } from "@/components/site-header";
 import { summaries } from "@/lib/catalog";
 import { getFinishes, getTaxonomy } from "@/lib/products";
 
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
 
 export default function ProductsPage() {
   const tax = getTaxonomy();
-  const categories = tax.categories.map((c) => ({ id: c.id, label: c.label, subs: c.sub_categories }));
+  const categories = tax.categories.map((c) => ({ id: c.id, label: c.label, blurb: c.blurb, image: CATEGORY_IMAGE[c.id], subs: c.sub_categories }));
   return (
     <main className="mx-auto w-full max-w-7xl px-4 py-10 sm:px-8 sm:py-14">
       <p className="eyebrow">Product range</p>

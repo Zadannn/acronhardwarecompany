@@ -1,10 +1,32 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Phone } from "lucide-react";
+import { MegaMenu, type MegaCategory } from "@/components/mega-menu";
 import { MobileNav } from "@/components/mobile-nav";
 import { WhatsAppIcon } from "@/components/icons";
 import { Button } from "@/components/ui/button";
+import { getProducts, getTaxonomy } from "@/lib/products";
 import { site, whatsappLink } from "@/lib/site";
+
+export const CATEGORY_IMAGE: Record<string, string> = {
+  "glass-hardware": "/products/acr-sp-shw-1h1f/main.webp",
+  "slim-profiles": "/products/acr-sp-sld-3s1f/main.webp",
+  "railing-profiles": "/products/acr-sp-dbl/main.webp",
+};
+
+function megaCategories(): MegaCategory[] {
+  const all = getProducts();
+  return getTaxonomy().categories.map((c) => ({
+    id: c.id,
+    label: c.label,
+    blurb: c.blurb,
+    image: CATEGORY_IMAGE[c.id],
+    count: all.filter((p) => p.category === c.id).length,
+    subs: c.sub_categories
+      .map((s) => ({ ...s, count: all.filter((p) => p.category === c.id && p.sub_category === s.id).length }))
+      .filter((s) => s.count > 0),
+  }));
+}
 
 export const NAV = [
   { href: "/products", label: "Products" },
@@ -33,13 +55,7 @@ export function SiteHeader() {
         <Link href="/" className="shrink-0" aria-label={`${site.name} home`}>
           <Image src="/brand/acron-logo.svg" alt={site.name} width={168} height={42} priority className="h-9 w-auto" />
         </Link>
-        <nav aria-label="Main" className="hidden flex-1 items-center gap-1 lg:flex">
-          {NAV.filter((n) => n.href !== "/products").map((n) => (
-            <Link key={n.href} href={n.href} className="rounded-sm px-2.5 py-2 text-sm font-medium text-foreground/80 hover:bg-surface hover:text-foreground">
-              {n.label}
-            </Link>
-          ))}
-        </nav>
+        <MegaMenu categories={megaCategories()} extra={NAV.filter((n) => !n.href.startsWith("/products"))} />
         <div className="ml-auto flex items-center gap-2">
           <Button asChild variant="outline" size="sm" className="hidden sm:inline-flex">
             <a href={`tel:${site.phoneE164}`}>

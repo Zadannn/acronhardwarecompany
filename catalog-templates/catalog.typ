@@ -34,8 +34,14 @@
 #show: base-page.with(meta)
 
 // headings: H1 = category opener (new page), H2 = sub-category band
+#let opener-images = (:)
+#for sec in data.sections { opener-images.insert(sec.label, sec.at("image", default: none)) }
 #show heading.where(level: 1): it => {
   pagebreak(weak: true)
+  let img = if it.body.has("text") { opener-images.at(it.body.text, default: none) } else { none }
+  if img != none {
+    block(width: 100%, height: 62mm, radius: 2pt, clip: true, below: 6mm, image(img, width: 100%, height: 62mm, fit: "cover"))
+  }
   block(below: 5mm)[
     #rect(width: 14mm, height: 1.2mm, fill: red, stroke: none)
     #v(2.5mm)

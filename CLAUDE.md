@@ -34,7 +34,10 @@ Next 16 Cache Components is on: no `new Date()`/`Math.random()` in server compon
 | `npm run build` | Runs `validate:data` first (prebuild), then `next build` |
 | `npm run validate:data` | Zod-validates every product JSON, plus duplicate, taxonomy and image-exists checks |
 | `npm run data:build` | Regenerates products from the raw PDFs (needs `reference_assets/`; see below) |
-| `npm run images:render` | three.js + headless Chromium: extrudes each railing `section.svg` into `render.webp` (re-run `data:build` afterwards) |
+| `npm run images:render` | three.js + headless Chromium: extrudes each `section.svg` (railing + slim parts) into `render*.webp` (re-run `data:build` afterwards) |
+| `npm run images:enhance` | EDSR super-resolution + rembg studio cut-out of catalog photos → `main.webp` (needs `.models/EDSR_x2.pb`; run **after** `data:build`, which resets photos) |
+
+**Full image/data rebuild order:** `data:build` → `images:render` → `data:build` → `images:enhance` → `build:catalogs`.
 | `npm run build:catalogs` | Typst → `public/catalogs/*.pdf` + `public/tds/<slug>.pdf` (flags: `-- --no-tds`, `-- --only=SKU`) |
 | `npm run lint` | ESLint |
 
@@ -87,4 +90,4 @@ fonts are in `catalog-templates/fonts/`. Company info comes from `src/lib/site.t
   has a licence for, never competitor/brand photos (see MISSING_DATA_REPORT.md §E). Bad crops: tune `crop_frac` in overrides.json.
 
 ## Open items
-See `MISSING_DATA_REPORT.md`: domain email, slim SKU dimensions, photography, SS 316 confirmation.
+See `MISSING_DATA_REPORT.md`: slim SKU dimensions, studio photography. SS 304 only (no 316); 6063-T6 claim removed.

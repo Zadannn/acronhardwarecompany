@@ -1,7 +1,7 @@
 {
   "sku_code": "AR-9000-CP",
-  "slug": "ar-9000-cp-floor-spring-combo-pack-ar-9000",
-  "name": "Floor Spring Combo Pack AR-9000",
+  "slug": "ar-9000-cp-ar-9000-floor-spring-combo-pack-150-kg",
+  "name": "AR-9000 Floor Spring Combo Pack — 150 kg",
   "category": "glass-hardware",
   "sub_category": "floor-springs",
   "finishes": [
@@ -17,16 +17,17 @@
   "technical_drawing": null,
   "image_source": "catalog-crop",
   "features": [
-    "Weight Capacity 150 kgs",
-    "Door Width: 1000 -— 1100mm",
-    "Double Spring Mechanism",
-    "Epoxy Coated",
-    "German Technology",
-    "S uper Spring Mechanism",
-    "Patch (304)",
-    "Lock Patch (304)"
+    "Heavy-duty load capacity up to 150 kg",
+    "Door width 1000–1100 mm",
+    "Double super-spring mechanism, German technology",
+    "Epoxy-coated body",
+    "Complete set with SS 304 top patch, bottom patch, lock patch, pivot & handle"
   ],
-  "specs": {},
+  "specs": {
+    "Door width": "1000–1100 mm",
+    "Mechanism": "Double super spring (German technology)",
+    "Combo includes": "SS 304 top patch, bottom patch, lock patch, pivot & handle"
+  },
   "variants": [],
   "system_components": [],
   "weight_kg_per_12ft": null,

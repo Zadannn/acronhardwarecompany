@@ -11,7 +11,8 @@
     "validate:data": "tsx scripts/validate-products.ts",
     "prebuild": "npm run validate:data",
     "build:catalogs": "npm run validate:data && tsx scripts/build-catalogs.ts",
-    "images:render": "node scripts/render-sections.mjs"
+    "images:render": "node scripts/render-sections.mjs",
+    "images:enhance": "python3 -I scripts/enhance-images.py"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",

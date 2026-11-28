@@ -1,6 +1,7 @@
 "use client";
 
 import Fuse from "fuse.js";
+import Image from "next/image";
 import { useSearchParams } from "next/navigation";
 import { useCallback, useMemo, useState } from "react";
 import { Search, SlidersHorizontal, X } from "lucide-react";
@@ -21,7 +22,7 @@ const EMPTY: Sel = { category: [], sub: [], finish: [], glass: [], material: [] 
 type Props = {
   products: ProductSummary[];
   finishes: Finish[];
-  categories: { id: string; label: string; subs: { id: string; label: string }[] }[];
+  categories: { id: string; label: string; blurb?: string; image?: string; subs: { id: string; label: string }[] }[];
 };
 
 function readParams(sp: URLSearchParams): { sel: Sel; q: string } {
@@ -31,9 +32,18 @@ function readParams(sp: URLSearchParams): { sel: Sel; q: string } {
 
 export function ProductBrowser({ products, finishes, categories }: Props) {
   const sp = useSearchParams();
-  const init = useMemo(() => readParams(new URLSearchParams(sp.toString())), [sp]);
-  const [sel, setSel] = useState<Sel>(init.sel);
-  const [q, setQ] = useState(init.q);
+  const spKey = sp.toString();
+  const [sel, setSel] = useState<Sel>(() => readParams(new URLSearchParams(spKey)).sel);
+  const [q, setQ] = useState(() => readParams(new URLSearchParams(spKey)).q);
+  // Header/footer/home links change only the query string: re-sync filters when the URL changes
+  // (our own replaceState writes produce the same values, so this is a no-op for in-page edits).
+  const [seenKey, setSeenKey] = useState(spKey);
+  if (spKey !== seenKey) {
+    const next = readParams(new URLSearchParams(spKey));
+    setSeenKey(spKey);
+    setSel(next.sel);
+    setQ(next.q);
+  }
   const finMap = useMemo(() => new Map(finishes.map((f) => [f.id, f])), [finishes]);
 
   const fuse = useMemo(
@@ -128,6 +138,19 @@ export function ProductBrowser({ products, finishes, categories }: Props) {
         <div className="sticky top-28">{facets}</div>
       </aside>
       <div className="min-w-0">
+        {sel.category.length === 1 && (() => {
+          const c = categories.find((x) => x.id === sel.category[0]);
+          return c?.image ? (
+            <div className="relative isolate mb-5 flex min-h-36 items-end overflow-hidden rounded-md bg-graphite p-5 sm:min-h-44">
+              <Image src={c.image} alt="" fill sizes="(min-width:1024px) 900px, 100vw" className="-z-10 object-cover opacity-70" />
+              <div className="absolute inset-0 -z-10 bg-gradient-to-r from-graphite via-graphite/70 to-transparent" />
+              <div className="max-w-lg">
+                <h2 className="text-2xl font-bold text-white">{c.label}</h2>
+                {c.blurb && <p className="mt-1 text-sm text-white/80">{c.blurb}</p>}
+              </div>
+            </div>
+          ) : null;
+        })()}
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
           <div className="relative flex-1">
             <Search className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" />

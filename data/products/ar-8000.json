@@ -1,7 +1,7 @@
 {
   "sku_code": "AR-8000",
-  "slug": "ar-8000-floor-spring-ar-8000-spring-only",
-  "name": "Floor Spring AR-8000 (Spring Only)",
+  "slug": "ar-8000-ar-8000-floor-spring-120-kg",
+  "name": "AR-8000 Floor Spring — 120 kg",
   "category": "glass-hardware",
   "sub_category": "floor-springs",
   "finishes": [
@@ -17,11 +17,16 @@
   "technical_drawing": null,
   "image_source": "catalog-crop",
   "features": [
-    "Door Width: 1000 —-1100mm",
-    "Double Spring Mechanism",
-    "Epoxy Coated"
+    "Load capacity up to 120 kg",
+    "Door width 1000–1100 mm",
+    "Double-spring mechanism",
+    "Epoxy-coated body"
   ],
-  "specs": {},
+  "specs": {
+    "Door width": "1000–1100 mm",
+    "Mechanism": "Double spring",
+    "Supplied as": "Spring only"
+  },
   "variants": [],
   "system_components": [],
   "weight_kg_per_12ft": null,
@@ -29,5 +34,5 @@
   "price_unit": "pc",
   "show_price": false,
   "source_ref": "acron-catalog-2022#p4",
-  "data_status": "partial"
+  "data_status": "complete"
 }
