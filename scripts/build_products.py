@@ -738,6 +738,19 @@ def main():
     for sku, p in slim.items():
         if "_slim" in p:
             p["images"], p["technical_drawing"] = slim_images(dslim, p, OUT_IMG / slugify(sku))
+        else:  # profile parts: Acron-authored nominal sections -> 3D renders (npm run images:render -- acr-sp-p --finish=...)
+            sec = ROOT / "scripts/data/slim-sections" / f"{slugify(sku)}.svg"
+            d = OUT_IMG / slugify(sku)
+            if sec.exists() and not DRY:
+                d.mkdir(parents=True, exist_ok=True)
+                (d / "section.svg").write_text(sec.read_text())
+                p["section_outline"] = web_path(d / "section.svg")
+            renders = [d / f"render-{f}.webp" for f in ("black", "gold", "champagne")]
+            if any(r.exists() for r in renders):
+                p["images"] = [web_path(r) for r in renders if r.exists()]
+                p["image_source"] = "3d-render"
+                p["specs"] = {"Profile series": p["dimensions_mm"].replace(" ", "") + " mm",
+                              "Image": "3D render of the standard section; request the die drawing for exact dimensions"}
         allp.append(p)
     for p in OVR.get("extra_products", []):
         p = dict(p)

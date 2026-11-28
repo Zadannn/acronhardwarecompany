@@ -17,14 +17,22 @@
   },
   "load_capacity_kg": null,
   "dimensions_mm": "25 × 45",
-  "images": [],
+  "images": [
+    "/products/acr-sp-p2545-hc/render-black.webp",
+    "/products/acr-sp-p2545-hc/render-gold.webp",
+    "/products/acr-sp-p2545-hc/render-champagne.webp"
+  ],
   "technical_drawing": null,
-  "image_source": null,
+  "image_source": "3d-render",
   "features": [],
-  "specs": {},
+  "specs": {
+    "Profile series": "25×45 mm",
+    "Image": "3D render of the standard section; request the die drawing for exact dimensions"
+  },
   "variants": [],
   "system_components": [],
   "weight_kg_per_12ft": null,
+  "section_outline": "/products/acr-sp-p2545-hc/section.svg",
   "price_inr": null,
   "price_unit": "length",
   "show_price": false,
