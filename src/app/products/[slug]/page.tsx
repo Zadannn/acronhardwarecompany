@@ -229,7 +229,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
         <Button asChild variant="outline" className="h-11 flex-none">
           <a href={`tel:${site.phoneE164}`} aria-label="Call"><Phone className="size-4" /></a>
         </Button>
-        <Button asChild className="h-11 flex-1 bg-whatsapp text-white hover:bg-whatsapp/90">
+        <Button asChild className="h-11 flex-1 bg-whatsapp text-white hover:bg-whatsapp-hover">
           <a href={whatsappLink(inquiryText({ sku: p.sku_code, name: p.name, url }))} target="_blank" rel="noopener">
             <WhatsAppIcon className="size-5" /> Get bulk quote · {p.sku_code}
           </a>

@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Download, ShieldCheck, Layers, Gauge, Ruler, Palette, Truck, Factory, PackageCheck, MapPin, Award } from "lucide-react";
 import { WhatsAppIcon } from "@/components/icons";
+import { JsonLd, webPageLd } from "@/components/json-ld";
 import { Button } from "@/components/ui/button";
 import { labels } from "@/lib/catalog";
 import { productHref } from "@/lib/format";
@@ -53,6 +54,13 @@ export default function Home() {
 
   return (
     <main>
+      <JsonLd
+        data={webPageLd({
+          path: "/",
+          name: `${site.name} — ${site.tagline}`,
+          description: site.description,
+        })}
+      />
       {/* Hero: brand first, flagship product second */}
       <section className="relative isolate overflow-hidden bg-graphite text-white">
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_75%_40%,#2b323c_0%,#1c2128_60%)]" />
@@ -338,7 +346,7 @@ export default function Home() {
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-4 py-14 sm:px-8 md:flex-row md:items-center">
           <div>
             <h2 className="text-3xl font-bold text-white">Dealer pricing & project quotes.</h2>
-            <p className="mt-2 text-white/85">Fabricators, dealers and architects — talk to our sales desk today.</p>
+            <p className="mt-2 text-white">Fabricators, dealers and architects — talk to our sales desk today.</p>
           </div>
           <div className="flex flex-wrap gap-3">
             <Button asChild size="lg" className="h-12 bg-white text-primary hover:bg-white/90">

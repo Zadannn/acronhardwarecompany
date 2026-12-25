@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono, Manrope } from "next/font/google";
-import { JsonLd, organizationLd } from "@/components/json-ld";
+import { JsonLd, organizationLd, websiteLd } from "@/components/json-ld";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { site } from "@/lib/site";
@@ -33,6 +33,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <div id="main" className="flex flex-1 flex-col">{children}</div>
         <SiteFooter />
         <JsonLd data={organizationLd} />
+        <JsonLd data={websiteLd} />
       </body>
     </html>
   );

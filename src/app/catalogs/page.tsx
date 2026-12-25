@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Download, FileText } from "lucide-react";
 import { WhatsAppIcon } from "@/components/icons";
+import { JsonLd, webPageLd } from "@/components/json-ld";
 import { Button } from "@/components/ui/button";
 import { CATALOGS, fileSizeMB, publicFileExists } from "@/lib/catalog";
 import { getProducts } from "@/lib/products";
@@ -16,6 +17,14 @@ export default function CatalogsPage() {
   const products = getProducts();
   return (
     <main className="mx-auto w-full max-w-7xl px-4 py-10 sm:px-8 sm:py-14">
+      <JsonLd
+        data={webPageLd({
+          type: "CollectionPage",
+          path: "/catalogs",
+          name: "Catalog Downloads",
+          description: "Download Acron PDF catalogs: Glass Hardware, Slim Aluminium Profile Systems, Glass Railing Profiles and the Master Catalog.",
+        })}
+      />
       <p className="eyebrow">Download center</p>
       <h1 className="mt-3 text-3xl font-bold sm:text-4xl">Catalogs</h1>
       <p className="mt-3 max-w-2xl text-muted-foreground">

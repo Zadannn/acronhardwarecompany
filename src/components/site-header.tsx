@@ -62,8 +62,13 @@ export function SiteHeader() {
               <Phone className="size-4" /> Call
             </a>
           </Button>
-          <Button asChild size="sm" className="bg-whatsapp text-white hover:bg-whatsapp/90">
-            <a href={whatsappLink(`Hello ${site.shortName}, I have an inquiry.`)} target="_blank" rel="noopener">
+          <Button asChild size="sm" className="bg-whatsapp text-white hover:bg-whatsapp-hover">
+            <a
+              href={whatsappLink(`Hello ${site.shortName}, I have an inquiry.`)}
+              target="_blank"
+              rel="noopener"
+              aria-label="Chat on WhatsApp"
+            >
               <WhatsAppIcon className="size-4" /> <span className="hidden sm:inline">WhatsApp</span>
             </a>
           </Button>

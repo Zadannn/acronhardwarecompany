@@ -95,7 +95,7 @@ export function PartnerForm() {
       </div>
       {error && <p className="text-sm text-destructive sm:col-span-2" role="alert">{error}</p>}
       <div className="flex flex-wrap gap-3 sm:col-span-2">
-        <Button type="submit" size="lg" className="h-11 bg-whatsapp text-white hover:bg-whatsapp/90">
+        <Button type="submit" size="lg" className="h-11 bg-whatsapp text-white hover:bg-whatsapp-hover">
           <WhatsAppIcon className="size-5" /> Send via WhatsApp
         </Button>
         <Button

@@ -20,6 +20,8 @@ export const site = {
   },
   mapsQuery: "F-17 Shubhash Chowk, Laxmi Nagar, Delhi 110092",
   stats: { customers: "40K+", years: "8+" },
+  /** Footer year. Hard-coded because Cache Components rejects `new Date()` during prerender. */
+  copyrightYear: 2026,
   roles: ["Manufacturer", "Importer", "Wholesaler", "Distributor"],
   /** Global price switch. Per-product `show_price` must also be true to render a price. */
   showPrices: false,
