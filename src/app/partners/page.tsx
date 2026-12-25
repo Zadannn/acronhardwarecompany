@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { BadgePercent, PackageCheck, Ruler, Headset } from "lucide-react";
+import { JsonLd, webPageLd } from "@/components/json-ld";
 import { PartnerForm } from "@/components/partner-form";
 
 export const metadata: Metadata = {
@@ -18,6 +19,13 @@ const PERKS = [
 export default function PartnersPage() {
   return (
     <main className="mx-auto grid w-full max-w-7xl gap-12 px-4 py-10 sm:px-8 sm:py-14 lg:grid-cols-[1fr_1.2fr]">
+      <JsonLd
+        data={webPageLd({
+          path: "/partners",
+          name: "Dealers, Fabricators & Architects",
+          description: "Partner with Acron Hardware Company — dealer pricing, project quotes, specification support and samples for glass hardware, slim profiles and railing systems.",
+        })}
+      />
       <div>
         <p className="eyebrow">B2B partners</p>
         <h1 className="mt-3 text-3xl font-bold sm:text-4xl">Grow with Acron.</h1>

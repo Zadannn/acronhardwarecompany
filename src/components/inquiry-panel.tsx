@@ -48,7 +48,7 @@ export function InquiryPanel({ sku, name, url, finishes }: { sku: string; name: 
           <Label htmlFor="qty" className="eyebrow mb-2 block">Quantity</Label>
           <Input id="qty" inputMode="numeric" placeholder="e.g. 100" value={qty} onChange={(e) => setQty(e.target.value.replace(/[^\d]/g, ""))} className="h-11 font-mono" />
         </div>
-        <Button asChild size="lg" className="h-11 flex-1 bg-whatsapp text-white hover:bg-whatsapp/90">
+        <Button asChild size="lg" className="h-11 flex-1 bg-whatsapp text-white hover:bg-whatsapp-hover">
           <a href={href} target="_blank" rel="noopener">
             <WhatsAppIcon className="size-5" /> WhatsApp bulk inquiry
           </a>

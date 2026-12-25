@@ -12,6 +12,7 @@
   --color-surface: var(--surface);
   --color-graphite: var(--graphite);
   --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-hover: var(--whatsapp-hover);
   --color-primary-hover: var(--primary-hover);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
@@ -74,7 +75,8 @@
   --ring: #d4141c;
   --surface: #f6f7f8;
   --graphite: #1c2128;
-  --whatsapp: #1fa855;
+  --whatsapp: #0f7a3f; /* darkened from #1FA855 so white labels meet WCAG AA (5.4:1) */
+  --whatsapp-hover: #0c6434;
   --metal-from: #b8bec6;
   --metal-to: #8e959e;
   --chart-1: #d4141c;

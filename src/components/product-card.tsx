@@ -32,7 +32,7 @@ export function ProductCard({ p, finishes, priority }: { p: CardProduct; finishe
             className="object-contain p-[8%] mix-blend-multiply transition-transform duration-300 group-hover:scale-[1.03]"
           />
         ) : (
-          <div className="flex h-full items-center justify-center font-mono text-2xl text-muted-foreground/60">{p.sku}</div>
+          <div className="flex h-full items-center justify-center font-mono text-2xl text-muted-foreground">{p.sku}</div>
         )}
       </div>
       <div className="flex flex-1 flex-col gap-1.5 border-t p-3">

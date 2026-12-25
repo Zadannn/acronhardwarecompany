@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { JsonLd, webPageLd } from "@/components/json-ld";
 import { Button } from "@/components/ui/button";
 import { getProducts, getTaxonomy } from "@/lib/products";
 import { site } from "@/lib/site";
@@ -21,6 +22,14 @@ export default function AboutPage() {
   const products = getProducts();
   return (
     <main>
+      <JsonLd
+        data={webPageLd({
+          type: "AboutPage",
+          path: "/about",
+          name: `About ${site.name}`,
+          description: `${site.name} is a Delhi-based manufacturer, importer, wholesaler and distributor of glass door hardware, slim aluminium profile systems and glass railing profiles.`,
+        })}
+      />
       <section className="mx-auto grid w-full max-w-7xl gap-12 px-4 py-12 sm:px-8 sm:py-16 lg:grid-cols-2">
         <div>
           <p className="eyebrow">About Acron</p>

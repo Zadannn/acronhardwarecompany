@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { WhatsAppIcon } from "@/components/icons";
-import { JsonLd } from "@/components/json-ld";
+import { JsonLd, webPageLd } from "@/components/json-ld";
 import { Button } from "@/components/ui/button";
 import { site, whatsappLink } from "@/lib/site";
 
@@ -33,7 +33,7 @@ export default function ContactPage() {
         <h1 className="mt-3 text-3xl font-bold sm:text-4xl">Talk to our sales team.</h1>
         <p className="mt-3 text-muted-foreground">Quotes, dealer pricing, samples and technical questions — WhatsApp is the fastest way to reach us.</p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row">
-          <Button asChild size="lg" className="h-12 bg-whatsapp text-white hover:bg-whatsapp/90">
+          <Button asChild size="lg" className="h-12 bg-whatsapp text-white hover:bg-whatsapp-hover">
             <a href={whatsappLink(`Hello ${site.shortName}, I have an inquiry.`)} target="_blank" rel="noopener"><WhatsAppIcon className="size-5" /> WhatsApp {site.phone}</a>
           </Button>
           <Button asChild size="lg" variant="outline" className="h-12">
@@ -65,6 +65,14 @@ export default function ContactPage() {
         <iframe title={`Map: ${addr}`} src={mapSrc} className="h-full min-h-80 w-full border-0" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
       </div>
       <JsonLd data={localLd} />
+      <JsonLd
+        data={webPageLd({
+          type: "ContactPage",
+          path: "/contact",
+          name: `Contact ${site.name}`,
+          description: `Contact ${site.name}, Laxmi Nagar, Delhi — call or WhatsApp ${site.phone} for quotes, dealer pricing and technical support.`,
+        })}
+      />
     </main>
   );
 }

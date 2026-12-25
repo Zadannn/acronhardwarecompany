@@ -41,7 +41,9 @@ export function SiteFooter() {
             <Link href="/contact" className="hover:text-white">Contact</Link>
           </nav>
         </div>
-        <p className="mx-auto max-w-7xl px-4 pb-6 text-xs text-white/50 sm:px-8">© {site.name}. All rights reserved.</p>
+        <p className="mx-auto max-w-7xl px-4 pb-6 text-xs text-white/50 sm:px-8">
+          © {site.copyrightYear} {site.name}. All rights reserved.
+        </p>
       </div>
     </footer>
   );
